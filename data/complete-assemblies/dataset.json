@@ -1,0 +1,2501 @@
+{
+  "case_count": 411,
+  "cases": [
+    {
+      "case_id": "assembly-00001",
+      "case_json_sha256": "a0219f2917f69def5a0b73ba38ede47a9f57b73b21b5c9769ecdf98e5a770daf",
+      "difficulty": "medium",
+      "path": "cases/assembly-00001"
+    },
+    {
+      "case_id": "assembly-00002",
+      "case_json_sha256": "9079eca8e1cee20be24bb78a6a41a3c93938e1d04eb9fca4eadc713531489fb4",
+      "difficulty": "medium",
+      "path": "cases/assembly-00002"
+    },
+    {
+      "case_id": "assembly-00003",
+      "case_json_sha256": "04f1bb25ca06dcfc23e3c6aee628b08e016797fa11220e704773f5a86276c2f1",
+      "difficulty": "small",
+      "path": "cases/assembly-00003"
+    },
+    {
+      "case_id": "assembly-00004",
+      "case_json_sha256": "b24dfbe2c496bb1b612562b7aadc13d6a13b320373cf17c344666bfef6697c98",
+      "difficulty": "complex",
+      "path": "cases/assembly-00004"
+    },
+    {
+      "case_id": "assembly-00005",
+      "case_json_sha256": "7accafcb99242e34215f6dc02b16c587c05e49312e1b2f5441c86931344b94ac",
+      "difficulty": "small",
+      "path": "cases/assembly-00005"
+    },
+    {
+      "case_id": "assembly-00006",
+      "case_json_sha256": "bbc4e8d8076e22af0225dee0acc1656a1ca6d849ae256ad4fb20b0f478176005",
+      "difficulty": "medium",
+      "path": "cases/assembly-00006"
+    },
+    {
+      "case_id": "assembly-00007",
+      "case_json_sha256": "a69010b3fc6d2c3e742e779e14c4688650d3d9f94a657cd37e4c664f15cca37f",
+      "difficulty": "small",
+      "path": "cases/assembly-00007"
+    },
+    {
+      "case_id": "assembly-00008",
+      "case_json_sha256": "56f7e2ab013b19f442c1d90092c3fd60996f0f8ebfe8dc7c7895646526ee7c29",
+      "difficulty": "medium",
+      "path": "cases/assembly-00008"
+    },
+    {
+      "case_id": "assembly-00009",
+      "case_json_sha256": "491c61d18e02d8f81836e00feed62ab3c2c073a4189a79e739901906ff41fcf6",
+      "difficulty": "small",
+      "path": "cases/assembly-00009"
+    },
+    {
+      "case_id": "assembly-00010",
+      "case_json_sha256": "6d8e24e750db0af69dc9eda6fcfee09dc251fadb3455fac49b2892f57817e518",
+      "difficulty": "medium",
+      "path": "cases/assembly-00010"
+    },
+    {
+      "case_id": "assembly-00011",
+      "case_json_sha256": "c3526c6675f344b12a537883b325b0c1daa3a830850ba17b125ebd2d795c1a77",
+      "difficulty": "small",
+      "path": "cases/assembly-00011"
+    },
+    {
+      "case_id": "assembly-00012",
+      "case_json_sha256": "18aa571de8b9aee33adf5d7a88d84a94ebc939f95713f6336054154f8a7422f2",
+      "difficulty": "small",
+      "path": "cases/assembly-00012"
+    },
+    {
+      "case_id": "assembly-00013",
+      "case_json_sha256": "2d294bc3e10bf47c6bd7934100bfdb3752dbab87876c151335de1025e6e1b444",
+      "difficulty": "small",
+      "path": "cases/assembly-00013"
+    },
+    {
+      "case_id": "assembly-00014",
+      "case_json_sha256": "c5f0e708581ccb0fa2e2db3d139477b319ad232de320781e7d2f1945300fdc21",
+      "difficulty": "complex",
+      "path": "cases/assembly-00014"
+    },
+    {
+      "case_id": "assembly-00015",
+      "case_json_sha256": "12af93f560bc405c5883a120355f50e9869efd4deeb9e61177765b0cc9c31752",
+      "difficulty": "complex",
+      "path": "cases/assembly-00015"
+    },
+    {
+      "case_id": "assembly-00016",
+      "case_json_sha256": "fd192ee165f180150cd38c750817febfee8c2dddef680416f9342bb692eb069d",
+      "difficulty": "small",
+      "path": "cases/assembly-00016"
+    },
+    {
+      "case_id": "assembly-00017",
+      "case_json_sha256": "0e1df19a669430c9b2f8c0c0f97a0a869677d5d2f59976e3833d19bb43a82036",
+      "difficulty": "medium",
+      "path": "cases/assembly-00017"
+    },
+    {
+      "case_id": "assembly-00018",
+      "case_json_sha256": "bbb62941ef0211c6ab74e78785c1e9762c614e05339e893c938871260b6bd2e3",
+      "difficulty": "medium",
+      "path": "cases/assembly-00018"
+    },
+    {
+      "case_id": "assembly-00019",
+      "case_json_sha256": "d349eef6d5be8ef01f7fe64dc6daaa637d7f8c717915255eb7e076f1d3353b38",
+      "difficulty": "small",
+      "path": "cases/assembly-00019"
+    },
+    {
+      "case_id": "assembly-00020",
+      "case_json_sha256": "38954059c5ba6d00588f6cc278e6d66fa9206ecfebd6c859a29fcc97031f33a8",
+      "difficulty": "complex",
+      "path": "cases/assembly-00020"
+    },
+    {
+      "case_id": "assembly-00021",
+      "case_json_sha256": "7709b0dbbf6f22626f771762acc00f109994289e4ce10660fb68fa8a67a195be",
+      "difficulty": "small",
+      "path": "cases/assembly-00021"
+    },
+    {
+      "case_id": "assembly-00022",
+      "case_json_sha256": "e3021a06e2e3ea158a3f769e9ae17a71c514c8dd6a6e25cc2ea49cc258d7b0d9",
+      "difficulty": "small",
+      "path": "cases/assembly-00022"
+    },
+    {
+      "case_id": "assembly-00023",
+      "case_json_sha256": "06f3386db10c71723db28782b71f0dc0cc05673952dbec0f42bdc44f894af545",
+      "difficulty": "small",
+      "path": "cases/assembly-00023"
+    },
+    {
+      "case_id": "assembly-00024",
+      "case_json_sha256": "f0d1263cc9caed2bb1972ebd387f668de6afb1acc59816da4ec42bec9a3e7e12",
+      "difficulty": "small",
+      "path": "cases/assembly-00024"
+    },
+    {
+      "case_id": "assembly-00025",
+      "case_json_sha256": "4ea11a42e6177be7bd74fb2a1e5a3e2fef7a2efd9ccbc6184ace128501335208",
+      "difficulty": "small",
+      "path": "cases/assembly-00025"
+    },
+    {
+      "case_id": "assembly-00026",
+      "case_json_sha256": "55910005b6dab7e51d6a78025cafb3e9aeaa65d088fb5f4bca59db46f5b344a0",
+      "difficulty": "small",
+      "path": "cases/assembly-00026"
+    },
+    {
+      "case_id": "assembly-00027",
+      "case_json_sha256": "32f25e8c6e78580fe0d4167421e17f5c908694c26f601b8d0545685d00712175",
+      "difficulty": "small",
+      "path": "cases/assembly-00027"
+    },
+    {
+      "case_id": "assembly-00028",
+      "case_json_sha256": "464f6aac5e592df5bec3aca17e4c34df899e22d1ce56ad585797956dc8c0d7eb",
+      "difficulty": "small",
+      "path": "cases/assembly-00028"
+    },
+    {
+      "case_id": "assembly-00029",
+      "case_json_sha256": "6c4898280908548d62ada1786223ef6c4be223be75f6d51decbf1125d9d2ea6b",
+      "difficulty": "medium",
+      "path": "cases/assembly-00029"
+    },
+    {
+      "case_id": "assembly-00030",
+      "case_json_sha256": "127ff4c694db82b7ab98359f3bf2aa0e344d044206d37c8c1b5fcb4ea6b4d72a",
+      "difficulty": "medium",
+      "path": "cases/assembly-00030"
+    },
+    {
+      "case_id": "assembly-00031",
+      "case_json_sha256": "bdbc30c51f855bb402e7d62abb3268dd34a36d469cb3e035eabe7f54349a3a11",
+      "difficulty": "small",
+      "path": "cases/assembly-00031"
+    },
+    {
+      "case_id": "assembly-00032",
+      "case_json_sha256": "f25460c331e73b0955ba96cac59d78de2edc8519d66b999d7a5b8b18b7221f79",
+      "difficulty": "small",
+      "path": "cases/assembly-00032"
+    },
+    {
+      "case_id": "assembly-00033",
+      "case_json_sha256": "879bdaedcfb4ff6bee49a545d49a754c65cb94c1d113110751e2163740fbc40e",
+      "difficulty": "complex",
+      "path": "cases/assembly-00033"
+    },
+    {
+      "case_id": "assembly-00034",
+      "case_json_sha256": "b97abdf3d8e65e8c8a7f0549d0fcc039dfa43ecfc712426966f4a861d7e095f2",
+      "difficulty": "complex",
+      "path": "cases/assembly-00034"
+    },
+    {
+      "case_id": "assembly-00035",
+      "case_json_sha256": "9333b0a3ab525c32dbaf79332f2461506a77d2ae5fd8aeb3cd22f7a9715cc97d",
+      "difficulty": "complex",
+      "path": "cases/assembly-00035"
+    },
+    {
+      "case_id": "assembly-00036",
+      "case_json_sha256": "76a6c500f2857cff60aeb5daa7d3927bb57034292359fa6b5a2b46f32043d830",
+      "difficulty": "medium",
+      "path": "cases/assembly-00036"
+    },
+    {
+      "case_id": "assembly-00037",
+      "case_json_sha256": "bf98f3b10d49eada8997f16888fab450f6d3daa328aa97f90f7dbcea0a57e208",
+      "difficulty": "small",
+      "path": "cases/assembly-00037"
+    },
+    {
+      "case_id": "assembly-00038",
+      "case_json_sha256": "f7f0facd1cf9a3a2ea4ef3207a6a4044d81bb5da16bc38035e4a4de10f0835ed",
+      "difficulty": "complex",
+      "path": "cases/assembly-00038"
+    },
+    {
+      "case_id": "assembly-00039",
+      "case_json_sha256": "d7f922d46bd0c36bbfdda7421e20903225d8d5c70120e8f09449b3e14d4e30ea",
+      "difficulty": "medium",
+      "path": "cases/assembly-00039"
+    },
+    {
+      "case_id": "assembly-00040",
+      "case_json_sha256": "5122c6ee5e34037d550be65d45c03cf8cb89330ef677e45b2b225de8f455f8bf",
+      "difficulty": "small",
+      "path": "cases/assembly-00040"
+    },
+    {
+      "case_id": "assembly-00041",
+      "case_json_sha256": "8b8e391dec4b1577647e8bc24bce5369a3fd6242dcc150859ffdf58551f5d7e4",
+      "difficulty": "small",
+      "path": "cases/assembly-00041"
+    },
+    {
+      "case_id": "assembly-00042",
+      "case_json_sha256": "fa2fb5fc571ce7dbdc316cf2971a8c7d78d827b9ea25e66eab9c25eb206face2",
+      "difficulty": "complex",
+      "path": "cases/assembly-00042"
+    },
+    {
+      "case_id": "assembly-00043",
+      "case_json_sha256": "59ba23d7edb0969e544d7ef4b9eda8152d0ed8b7220cbc4d9ca1129698aeb83f",
+      "difficulty": "small",
+      "path": "cases/assembly-00043"
+    },
+    {
+      "case_id": "assembly-00044",
+      "case_json_sha256": "0ac17828bad3ea81a01c3ae166de2465d59ad7e8e5ec6ff2996856396c95c3b8",
+      "difficulty": "medium",
+      "path": "cases/assembly-00044"
+    },
+    {
+      "case_id": "assembly-00045",
+      "case_json_sha256": "db561ad600ce3037ea925b13e4bbb22d5beb5cb6a7348aac39e303bf5480f5a1",
+      "difficulty": "complex",
+      "path": "cases/assembly-00045"
+    },
+    {
+      "case_id": "assembly-00046",
+      "case_json_sha256": "0e995292264f98eb018ddf56d498f707e27fe969f0559312fc23e7f440e50a12",
+      "difficulty": "small",
+      "path": "cases/assembly-00046"
+    },
+    {
+      "case_id": "assembly-00047",
+      "case_json_sha256": "1b3eb776c3ebd5894c75e7818c6f35fdef6e67033f8c9e51b62a299d5fbc5c78",
+      "difficulty": "small",
+      "path": "cases/assembly-00047"
+    },
+    {
+      "case_id": "assembly-00048",
+      "case_json_sha256": "82de1bbcdb8ebc276683b958cc8f2c5cd722678825e5a693cc35db358bc6efb5",
+      "difficulty": "small",
+      "path": "cases/assembly-00048"
+    },
+    {
+      "case_id": "assembly-00049",
+      "case_json_sha256": "8fa9468559c1d612fde3f9e5e5e43aa0e177cec32a625bc2556ecb8e0c2292df",
+      "difficulty": "medium",
+      "path": "cases/assembly-00049"
+    },
+    {
+      "case_id": "assembly-00050",
+      "case_json_sha256": "c36979c625438dd580659c78b48f4c08791c75ec75d19418b7c799ea98afd466",
+      "difficulty": "medium",
+      "path": "cases/assembly-00050"
+    },
+    {
+      "case_id": "assembly-00051",
+      "case_json_sha256": "f18eafc804cfdd529bea900adeddd36137b47c8d7c8939b5e59cc281aa384ad0",
+      "difficulty": "medium",
+      "path": "cases/assembly-00051"
+    },
+    {
+      "case_id": "assembly-00052",
+      "case_json_sha256": "fc8641a04f41e059ee40243411ea84df48222f1c8a04e8f5987adf03c90d30dc",
+      "difficulty": "small",
+      "path": "cases/assembly-00052"
+    },
+    {
+      "case_id": "assembly-00053",
+      "case_json_sha256": "13cef3e6fc50ab370242e1d8ff897aae096914b9d56fd58a497c1bae40d881f4",
+      "difficulty": "small",
+      "path": "cases/assembly-00053"
+    },
+    {
+      "case_id": "assembly-00054",
+      "case_json_sha256": "95932c895f2fbca3c565f9464f6f6612a53e4ad54114a774e747f4621b9d1cf8",
+      "difficulty": "complex",
+      "path": "cases/assembly-00054"
+    },
+    {
+      "case_id": "assembly-00055",
+      "case_json_sha256": "8814c34784261de26e27f11fec3c69fd7899ee4e0300d87bbfc3d56b12063f54",
+      "difficulty": "small",
+      "path": "cases/assembly-00055"
+    },
+    {
+      "case_id": "assembly-00056",
+      "case_json_sha256": "645302bf8be9643b6445ab007eeb6847ecbad09f5b608dbb6ab0676283293b26",
+      "difficulty": "complex",
+      "path": "cases/assembly-00056"
+    },
+    {
+      "case_id": "assembly-00057",
+      "case_json_sha256": "94ec9704c8c98599e8b30a3ddf32dd25c7825c11d7fd60e2c87f65a186a3503f",
+      "difficulty": "complex",
+      "path": "cases/assembly-00057"
+    },
+    {
+      "case_id": "assembly-00058",
+      "case_json_sha256": "cfb39486b9c2dbb6b54152b1c6246651b43d5c81aba4a480215d4b2aa142a500",
+      "difficulty": "small",
+      "path": "cases/assembly-00058"
+    },
+    {
+      "case_id": "assembly-00059",
+      "case_json_sha256": "04eac3a1a2ab39899b9ec9cf8ec93e94d3b8bebd1d168f27952cec063aec4c67",
+      "difficulty": "complex",
+      "path": "cases/assembly-00059"
+    },
+    {
+      "case_id": "assembly-00060",
+      "case_json_sha256": "2d9cc7740aaea2f2eca3321b28cf18e72e9f8e128baf8b2f4e54d1e171777f66",
+      "difficulty": "small",
+      "path": "cases/assembly-00060"
+    },
+    {
+      "case_id": "assembly-00061",
+      "case_json_sha256": "9be3985038e5b14d746df75fd624ee023509358d0539c2773397634739a8ece4",
+      "difficulty": "small",
+      "path": "cases/assembly-00061"
+    },
+    {
+      "case_id": "assembly-00062",
+      "case_json_sha256": "fc4c68a3e02e524df0898b9013945694f9414ea6994cdcf6ac866839a3e05903",
+      "difficulty": "medium",
+      "path": "cases/assembly-00062"
+    },
+    {
+      "case_id": "assembly-00063",
+      "case_json_sha256": "81411957f56fc3d30679bfa34842413a626003ac4e1cd536cc00ab57542fafd1",
+      "difficulty": "medium",
+      "path": "cases/assembly-00063"
+    },
+    {
+      "case_id": "assembly-00064",
+      "case_json_sha256": "e07c961f7bbc389256c5bfb873f6a11b594cbcc51c99c647184e51fd5a3f3808",
+      "difficulty": "medium",
+      "path": "cases/assembly-00064"
+    },
+    {
+      "case_id": "assembly-00065",
+      "case_json_sha256": "3a182965effa043f14a4a858073fe703881b24af0ff1a5de8e6ee23c83dfcefa",
+      "difficulty": "medium",
+      "path": "cases/assembly-00065"
+    },
+    {
+      "case_id": "assembly-00066",
+      "case_json_sha256": "5843fd490004f9492f7d2380a4311be6a671c86f84d67d2e0418a8ee2aa18dd2",
+      "difficulty": "small",
+      "path": "cases/assembly-00066"
+    },
+    {
+      "case_id": "assembly-00067",
+      "case_json_sha256": "cf8081bd43957bcc18708e608c41957d4e640de16b84015992c764005f6c3789",
+      "difficulty": "small",
+      "path": "cases/assembly-00067"
+    },
+    {
+      "case_id": "assembly-00068",
+      "case_json_sha256": "20629598998e9d6b679c1003b04d3efe08b41b39db842d01923e70421ce38620",
+      "difficulty": "complex",
+      "path": "cases/assembly-00068"
+    },
+    {
+      "case_id": "assembly-00069",
+      "case_json_sha256": "d29a12ca7b4fa559c9f19b477eba05206dfc271e0c6e03c4f9799cd8b4df0adb",
+      "difficulty": "small",
+      "path": "cases/assembly-00069"
+    },
+    {
+      "case_id": "assembly-00070",
+      "case_json_sha256": "c4e95e70373263f4c839f0adf48cdd5d7146cb362409496684dc9b6680e24787",
+      "difficulty": "small",
+      "path": "cases/assembly-00070"
+    },
+    {
+      "case_id": "assembly-00071",
+      "case_json_sha256": "f8b55998b11a68385e3064d5d025db45d534be285168edfb1fe08a403f259eec",
+      "difficulty": "medium",
+      "path": "cases/assembly-00071"
+    },
+    {
+      "case_id": "assembly-00072",
+      "case_json_sha256": "3bdae1973b98044bff4d1020545c618e9afc7d9e8ebe3cd3780efdc4125e3c71",
+      "difficulty": "small",
+      "path": "cases/assembly-00072"
+    },
+    {
+      "case_id": "assembly-00073",
+      "case_json_sha256": "a503601637117a822f9b537331dda2db09c50314ad306eb8186bf0953a3a9802",
+      "difficulty": "medium",
+      "path": "cases/assembly-00073"
+    },
+    {
+      "case_id": "assembly-00074",
+      "case_json_sha256": "c47d149864b5c15212a92b6867484a28d06228da7149f85f86f41af7ed7a8581",
+      "difficulty": "medium",
+      "path": "cases/assembly-00074"
+    },
+    {
+      "case_id": "assembly-00075",
+      "case_json_sha256": "f4501bc19e22424de9958322a6f921bc1db39db9cc85e0078becf930dff1e01c",
+      "difficulty": "medium",
+      "path": "cases/assembly-00075"
+    },
+    {
+      "case_id": "assembly-00076",
+      "case_json_sha256": "0f13d6ab94ff257825553ee27c0689c9499714def553d102e82e75807a110444",
+      "difficulty": "complex",
+      "path": "cases/assembly-00076"
+    },
+    {
+      "case_id": "assembly-00077",
+      "case_json_sha256": "1229a6da2e42554b85da9fd9b185b6658f5102d456d8ec383bd3f8b1796a0c17",
+      "difficulty": "medium",
+      "path": "cases/assembly-00077"
+    },
+    {
+      "case_id": "assembly-00078",
+      "case_json_sha256": "ab0ea2c1e27ad4f7e16f388cb595eafa48edddfccb5225cc39c6a1c3c1a14385",
+      "difficulty": "complex",
+      "path": "cases/assembly-00078"
+    },
+    {
+      "case_id": "assembly-00079",
+      "case_json_sha256": "dc4d57142e2343ff3cb0a7b19e4234a355b0912ae02272e2dd13206b3020f1eb",
+      "difficulty": "medium",
+      "path": "cases/assembly-00079"
+    },
+    {
+      "case_id": "assembly-00080",
+      "case_json_sha256": "d6ec5398c5b061c6d2a4660c7d8a0f2d8fea4bf418d21d9160aa2cdf89bad600",
+      "difficulty": "medium",
+      "path": "cases/assembly-00080"
+    },
+    {
+      "case_id": "assembly-00081",
+      "case_json_sha256": "edf37594a70a3b813eacb1fcbb5c520ebcf0e64aa67db76500e8847cfb5627bd",
+      "difficulty": "complex",
+      "path": "cases/assembly-00081"
+    },
+    {
+      "case_id": "assembly-00082",
+      "case_json_sha256": "7f7a510fa605f697c585df6e418d55734383da97519a746de3fdc24da963ca49",
+      "difficulty": "medium",
+      "path": "cases/assembly-00082"
+    },
+    {
+      "case_id": "assembly-00083",
+      "case_json_sha256": "70efe7580267f1adbfe9a531db69b339ced96757ac2a20e94d4473664e93db71",
+      "difficulty": "medium",
+      "path": "cases/assembly-00083"
+    },
+    {
+      "case_id": "assembly-00084",
+      "case_json_sha256": "e8578d525a654a1843979f250fbf0794fd245b8eb4b98e020fc9ef6d8ac453d2",
+      "difficulty": "small",
+      "path": "cases/assembly-00084"
+    },
+    {
+      "case_id": "assembly-00085",
+      "case_json_sha256": "ddb4c54c08349481e51a526b89fd671285dba07dc8d97cbd8d8242781d15bd2a",
+      "difficulty": "small",
+      "path": "cases/assembly-00085"
+    },
+    {
+      "case_id": "assembly-00086",
+      "case_json_sha256": "44e6713b71cc3acc9ad22a96bcd56288137386bb92c465c4529ae4efcda59265",
+      "difficulty": "complex",
+      "path": "cases/assembly-00086"
+    },
+    {
+      "case_id": "assembly-00087",
+      "case_json_sha256": "6d05872c535356afe845734ac9a52e3661acc46c1560c0640412f75a3da233f1",
+      "difficulty": "medium",
+      "path": "cases/assembly-00087"
+    },
+    {
+      "case_id": "assembly-00088",
+      "case_json_sha256": "3ab973772dbfc2f4f53b5ebe2771cf19b64af9138a8dcfe81d16113a6bace3a3",
+      "difficulty": "small",
+      "path": "cases/assembly-00088"
+    },
+    {
+      "case_id": "assembly-00089",
+      "case_json_sha256": "aebd37712f61a1e0c8070533b996e114f15d078c1390dcbc08dc2ec70d9fbe1d",
+      "difficulty": "small",
+      "path": "cases/assembly-00089"
+    },
+    {
+      "case_id": "assembly-00090",
+      "case_json_sha256": "6509cf1fdc4be7a078a97d5a17c15a6e906526b2a6aab55319dea6796c661f9e",
+      "difficulty": "small",
+      "path": "cases/assembly-00090"
+    },
+    {
+      "case_id": "assembly-00091",
+      "case_json_sha256": "9016c6bc8d991254ee7a26a577cb66a3181d15f8886b86ee57c87e1857b3ca3a",
+      "difficulty": "complex",
+      "path": "cases/assembly-00091"
+    },
+    {
+      "case_id": "assembly-00092",
+      "case_json_sha256": "3c0eb368b272858aee967d5bf10c097eb429815617b0cd6b24fc614fb2a9a5b9",
+      "difficulty": "medium",
+      "path": "cases/assembly-00092"
+    },
+    {
+      "case_id": "assembly-00093",
+      "case_json_sha256": "1235d710328c5d5837fdcc78d0866b1389b338154ade86e5b1af1384bac87b0c",
+      "difficulty": "complex",
+      "path": "cases/assembly-00093"
+    },
+    {
+      "case_id": "assembly-00094",
+      "case_json_sha256": "80c2d1d8bdf86e6e82374a5fa93d1bd00c9f3c5417d494307fd56270014fb1f6",
+      "difficulty": "complex",
+      "path": "cases/assembly-00094"
+    },
+    {
+      "case_id": "assembly-00095",
+      "case_json_sha256": "17cb48d04cbf00db939519615bc70cbb31ab0d22c651b2b5d9b851175dd85bdc",
+      "difficulty": "small",
+      "path": "cases/assembly-00095"
+    },
+    {
+      "case_id": "assembly-00096",
+      "case_json_sha256": "1e08128f0a1f24dacdd827281bb57500ee57c1925b8667935e4c18e7f2f4ed7b",
+      "difficulty": "medium",
+      "path": "cases/assembly-00096"
+    },
+    {
+      "case_id": "assembly-00097",
+      "case_json_sha256": "6ef8cd8a7fa36cdf2280c5b3693907ac3bfb1d86ce56afafc4621ce93ddb334f",
+      "difficulty": "medium",
+      "path": "cases/assembly-00097"
+    },
+    {
+      "case_id": "assembly-00098",
+      "case_json_sha256": "bcec69499bcbfea30f123be974db12a63510fa6c7bbed1c4b04c78e2c1c34623",
+      "difficulty": "medium",
+      "path": "cases/assembly-00098"
+    },
+    {
+      "case_id": "assembly-00099",
+      "case_json_sha256": "82578c01d3e0e053ad611372613a9c17bdec6f30280474b87542ec08f39b79d3",
+      "difficulty": "medium",
+      "path": "cases/assembly-00099"
+    },
+    {
+      "case_id": "assembly-00100",
+      "case_json_sha256": "0978344a0f15a59a93f8922ff407c9993f076d2c89d7cfcebf8d2ad081a0667c",
+      "difficulty": "medium",
+      "path": "cases/assembly-00100"
+    },
+    {
+      "case_id": "assembly-00101",
+      "case_json_sha256": "00f6b31aac300325eac134e240c4f9c4a67cb471aeb6c22723d182122f73486d",
+      "difficulty": "complex",
+      "path": "cases/assembly-00101"
+    },
+    {
+      "case_id": "assembly-00102",
+      "case_json_sha256": "55ee54a348b43526030413458c7f8f80c102697e50de3d508666aba5ffdd7668",
+      "difficulty": "small",
+      "path": "cases/assembly-00102"
+    },
+    {
+      "case_id": "assembly-00103",
+      "case_json_sha256": "49235ff9aa94c4463d3577d462f25003491d9c7f9cf8d9177ca60228405608a6",
+      "difficulty": "small",
+      "path": "cases/assembly-00103"
+    },
+    {
+      "case_id": "assembly-00104",
+      "case_json_sha256": "45826825cee7ece2a2f98c3742f02609644b2021f745ecaca79ae579069db0b6",
+      "difficulty": "complex",
+      "path": "cases/assembly-00104"
+    },
+    {
+      "case_id": "assembly-00105",
+      "case_json_sha256": "91e683d1c05cf91e479c91724fe5dd31d9a491619e4e4fb3f77e93c3a807f448",
+      "difficulty": "small",
+      "path": "cases/assembly-00105"
+    },
+    {
+      "case_id": "assembly-00106",
+      "case_json_sha256": "cb05d17d317707fec26aa46a081a12ef25f895cb8dc1a5eb0b546676a686b1e5",
+      "difficulty": "medium",
+      "path": "cases/assembly-00106"
+    },
+    {
+      "case_id": "assembly-00107",
+      "case_json_sha256": "4c4eecb4da1963f21b572b88c51b88306ffda48f0de2327cd7cbb4e6b05f60b3",
+      "difficulty": "medium",
+      "path": "cases/assembly-00107"
+    },
+    {
+      "case_id": "assembly-00108",
+      "case_json_sha256": "5508948eb431409178ac024aa4ba5b8baff8e3cd58fe18006c2be3083b3dd40b",
+      "difficulty": "small",
+      "path": "cases/assembly-00108"
+    },
+    {
+      "case_id": "assembly-00109",
+      "case_json_sha256": "881c51dfc72d31edb36e12ac3ca98bdd1c1ab1404f274395c81dee9b87d600e1",
+      "difficulty": "medium",
+      "path": "cases/assembly-00109"
+    },
+    {
+      "case_id": "assembly-00110",
+      "case_json_sha256": "d38c250363c6baa3aadee4d63231673bc840ea2a123628514b623ffa71a97c3e",
+      "difficulty": "medium",
+      "path": "cases/assembly-00110"
+    },
+    {
+      "case_id": "assembly-00111",
+      "case_json_sha256": "88414450e1e56cb5f5ed764b2cc12c5e603560034cde84bfcb10dfd946de3b4e",
+      "difficulty": "small",
+      "path": "cases/assembly-00111"
+    },
+    {
+      "case_id": "assembly-00112",
+      "case_json_sha256": "67afaf51c2bb6e71b0332e7d303b73f4748f9349ac2b707aa33a2f7dfd5e85d3",
+      "difficulty": "complex",
+      "path": "cases/assembly-00112"
+    },
+    {
+      "case_id": "assembly-00113",
+      "case_json_sha256": "41d701eab0e84e132ca0f4fab6319dd91c9c8bfb08ccf2b4db29fef48cfcd1ac",
+      "difficulty": "complex",
+      "path": "cases/assembly-00113"
+    },
+    {
+      "case_id": "assembly-00114",
+      "case_json_sha256": "fd20745ecc219eb5523fa6567f91e182dcabe9ca142cd5b93cd99160c44e74b1",
+      "difficulty": "small",
+      "path": "cases/assembly-00114"
+    },
+    {
+      "case_id": "assembly-00115",
+      "case_json_sha256": "ee1418a9af01b90b42fb42c2a03d7255670fbfe6afb167a408ca2f6f97b09dbb",
+      "difficulty": "small",
+      "path": "cases/assembly-00115"
+    },
+    {
+      "case_id": "assembly-00116",
+      "case_json_sha256": "b20475aa0eca677bad91f3e56914671f18b3887a1a1ada029057986aac0342aa",
+      "difficulty": "complex",
+      "path": "cases/assembly-00116"
+    },
+    {
+      "case_id": "assembly-00117",
+      "case_json_sha256": "17bfafa3ff536eadaa726845e2cd41930f2da47d766b84e83dde97101b91d294",
+      "difficulty": "small",
+      "path": "cases/assembly-00117"
+    },
+    {
+      "case_id": "assembly-00118",
+      "case_json_sha256": "12416aea320a262993af9680028facca10796adc44c64788da39b6c3db5a1e47",
+      "difficulty": "small",
+      "path": "cases/assembly-00118"
+    },
+    {
+      "case_id": "assembly-00119",
+      "case_json_sha256": "3dc2f776c66974b8800099d4cfb88272acd68c82c55197f9d3441b0b2320d4eb",
+      "difficulty": "small",
+      "path": "cases/assembly-00119"
+    },
+    {
+      "case_id": "assembly-00120",
+      "case_json_sha256": "885b8a7c98ca81b2d2a5892186a4c0769ecf560653e9c49e929c998e9bb20ae5",
+      "difficulty": "small",
+      "path": "cases/assembly-00120"
+    },
+    {
+      "case_id": "assembly-00121",
+      "case_json_sha256": "e66e45d52ed407da688485a4c88214bcfac2cb76a6deaad3296240b25c0bec9e",
+      "difficulty": "medium",
+      "path": "cases/assembly-00121"
+    },
+    {
+      "case_id": "assembly-00122",
+      "case_json_sha256": "44cfed0c56f39c27ef34de754affa5ebdfa672eb4ec1d50bbaa920c38a1dd975",
+      "difficulty": "medium",
+      "path": "cases/assembly-00122"
+    },
+    {
+      "case_id": "assembly-00123",
+      "case_json_sha256": "7022ff2aa8aabad19a593d4d3c308b861d49d2824e321da03f84e02afd1d8033",
+      "difficulty": "small",
+      "path": "cases/assembly-00123"
+    },
+    {
+      "case_id": "assembly-00124",
+      "case_json_sha256": "cb0d79828ed7efdba0bb14fca95cc395cf153c2ce417322d3466b5cbe0c19de2",
+      "difficulty": "small",
+      "path": "cases/assembly-00124"
+    },
+    {
+      "case_id": "assembly-00125",
+      "case_json_sha256": "b25064ba194a56c921ef2e9d4d03703650062bbf9d187bca02130031247e2928",
+      "difficulty": "complex",
+      "path": "cases/assembly-00125"
+    },
+    {
+      "case_id": "assembly-00126",
+      "case_json_sha256": "92e79aa328318c1c7b41f0a41aaa197acd146e7b1dada04119e5a47b25467c64",
+      "difficulty": "medium",
+      "path": "cases/assembly-00126"
+    },
+    {
+      "case_id": "assembly-00127",
+      "case_json_sha256": "ae0908819cd2bb6d4690d1108cc2e2d282ba2c70a29a37ff4d6c067890034acb",
+      "difficulty": "complex",
+      "path": "cases/assembly-00127"
+    },
+    {
+      "case_id": "assembly-00128",
+      "case_json_sha256": "121f47e0c425ffdd9a83e32e52a5ee8036f27806b4a42096b040543aa4963270",
+      "difficulty": "complex",
+      "path": "cases/assembly-00128"
+    },
+    {
+      "case_id": "assembly-00129",
+      "case_json_sha256": "6d2431ebdbcb915e89d211e3fcaf17a49d8b51eec961887184a6fd5143c60b47",
+      "difficulty": "complex",
+      "path": "cases/assembly-00129"
+    },
+    {
+      "case_id": "assembly-00130",
+      "case_json_sha256": "03f29a4dc3be15ba00dd8c33e558d7fbb277f21bceb18ef31c12bfbf357f7448",
+      "difficulty": "small",
+      "path": "cases/assembly-00130"
+    },
+    {
+      "case_id": "assembly-00131",
+      "case_json_sha256": "74c60bdd7e686e263dd01cfd42ba23aff46b9c3955d4a1280e7b7696a2d1f672",
+      "difficulty": "medium",
+      "path": "cases/assembly-00131"
+    },
+    {
+      "case_id": "assembly-00132",
+      "case_json_sha256": "0d80570d7ca875c945495f55da3d1b1e32ead86c51090025cd9715064ee7d2f3",
+      "difficulty": "small",
+      "path": "cases/assembly-00132"
+    },
+    {
+      "case_id": "assembly-00133",
+      "case_json_sha256": "2fa65f2359e0134af8c54adef2a9c0303c0e8aa31a18f36fe64642ac6c206cd6",
+      "difficulty": "small",
+      "path": "cases/assembly-00133"
+    },
+    {
+      "case_id": "assembly-00134",
+      "case_json_sha256": "0241291f668c0c6a48e994aba7366c99671616c5c923092db113ec3690093fbc",
+      "difficulty": "medium",
+      "path": "cases/assembly-00134"
+    },
+    {
+      "case_id": "assembly-00135",
+      "case_json_sha256": "4d01119aaab9ed3730590c57f66bdcc8b18a04db9fbc50e469e372947fde5954",
+      "difficulty": "medium",
+      "path": "cases/assembly-00135"
+    },
+    {
+      "case_id": "assembly-00136",
+      "case_json_sha256": "00346790eb27d1ec8e9e026bedd3bb7fc5aa56b293952c8959de7ed45a3cd327",
+      "difficulty": "medium",
+      "path": "cases/assembly-00136"
+    },
+    {
+      "case_id": "assembly-00137",
+      "case_json_sha256": "68e0e0852a2c02ee1b6a8ad4e9eaa537010513b0f0b46a35ba8ae001f9c5d73f",
+      "difficulty": "complex",
+      "path": "cases/assembly-00137"
+    },
+    {
+      "case_id": "assembly-00138",
+      "case_json_sha256": "c5d04203ecae14699c67f9cb3760472f3ad6cf1451dd2c9474065efca381159c",
+      "difficulty": "medium",
+      "path": "cases/assembly-00138"
+    },
+    {
+      "case_id": "assembly-00139",
+      "case_json_sha256": "ccf3b2c00a88028b0eeab8638219d26a7939b7c799f64a0a5a853f67beb7e44c",
+      "difficulty": "complex",
+      "path": "cases/assembly-00139"
+    },
+    {
+      "case_id": "assembly-00140",
+      "case_json_sha256": "41ef90b0d0524bc8bb2cbc08bc9ccd98ac2bc91933062e9c6c0ddb5e4cac857d",
+      "difficulty": "small",
+      "path": "cases/assembly-00140"
+    },
+    {
+      "case_id": "assembly-00141",
+      "case_json_sha256": "7c81b5d04f2ce1d9a66fd5f90f3e8ff3b09b685255631900fd0bd2d1af55fcbe",
+      "difficulty": "small",
+      "path": "cases/assembly-00141"
+    },
+    {
+      "case_id": "assembly-00142",
+      "case_json_sha256": "c120a6e789f8e2932e461ebeaa3de5ebf70a9c8d948cc37181a985b6e7df52a4",
+      "difficulty": "small",
+      "path": "cases/assembly-00142"
+    },
+    {
+      "case_id": "assembly-00143",
+      "case_json_sha256": "739d7a7f833fbb3c4001998eec4952380f390e7d5682eb9844176b70cc901853",
+      "difficulty": "small",
+      "path": "cases/assembly-00143"
+    },
+    {
+      "case_id": "assembly-00144",
+      "case_json_sha256": "2fa0d724463801a12b4fae68332497817c0ef59c9a996407e29ad848937a707a",
+      "difficulty": "small",
+      "path": "cases/assembly-00144"
+    },
+    {
+      "case_id": "assembly-00145",
+      "case_json_sha256": "c7ced8331a724969ae3e4de3e38548e7dcf0b57d160fe67e9ee89e50d7ea06de",
+      "difficulty": "small",
+      "path": "cases/assembly-00145"
+    },
+    {
+      "case_id": "assembly-00146",
+      "case_json_sha256": "b3aac5d57ebf6a99e411ffee93a8e4397f913c2a504d330bbd17509e41c7aafc",
+      "difficulty": "medium",
+      "path": "cases/assembly-00146"
+    },
+    {
+      "case_id": "assembly-00147",
+      "case_json_sha256": "699be67f19c7606e4870c920c1e508356ce7353167da5203e9d2ec1f53fdd9d7",
+      "difficulty": "complex",
+      "path": "cases/assembly-00147"
+    },
+    {
+      "case_id": "assembly-00148",
+      "case_json_sha256": "034d1e12d4ab1253d2f4417872beec239ed9fc92f351df23188d47ead494950b",
+      "difficulty": "small",
+      "path": "cases/assembly-00148"
+    },
+    {
+      "case_id": "assembly-00149",
+      "case_json_sha256": "da9d1715e2ff7ed0999151e122c80727fdfe65ca645564436ca876b631aaa3df",
+      "difficulty": "small",
+      "path": "cases/assembly-00149"
+    },
+    {
+      "case_id": "assembly-00150",
+      "case_json_sha256": "e43c856553a4daa77318bb0ff4036e35d5e8c198dbda006b561dab21ad14943c",
+      "difficulty": "small",
+      "path": "cases/assembly-00150"
+    },
+    {
+      "case_id": "assembly-00151",
+      "case_json_sha256": "531c7ddb3b51faa844d47ff5413537192aa36d6252553ee2a25df2df9ab17d76",
+      "difficulty": "medium",
+      "path": "cases/assembly-00151"
+    },
+    {
+      "case_id": "assembly-00152",
+      "case_json_sha256": "1225f0927c79375551f7066d0dcc5884646352173e54e73a41202aa5663e2eea",
+      "difficulty": "small",
+      "path": "cases/assembly-00152"
+    },
+    {
+      "case_id": "assembly-00153",
+      "case_json_sha256": "8fe4427ff2f4230dda05b6d7724d832472d9a225603754ce756afcce61e2bbe5",
+      "difficulty": "small",
+      "path": "cases/assembly-00153"
+    },
+    {
+      "case_id": "assembly-00154",
+      "case_json_sha256": "735a3d62f744c22c76db073d2bb420b6d95b66c2a78cdd02f4d59cb20805acb8",
+      "difficulty": "small",
+      "path": "cases/assembly-00154"
+    },
+    {
+      "case_id": "assembly-00155",
+      "case_json_sha256": "9dfd0791f7f49647dabe71dc632fe24c4f6c0a3e144e258138e123edda8504ca",
+      "difficulty": "medium",
+      "path": "cases/assembly-00155"
+    },
+    {
+      "case_id": "assembly-00156",
+      "case_json_sha256": "22e577c1b1bb2ed6e55506a88f5f4d369013ef6fde52e4f075fd36b5986b15c3",
+      "difficulty": "medium",
+      "path": "cases/assembly-00156"
+    },
+    {
+      "case_id": "assembly-00157",
+      "case_json_sha256": "38c4ea36cfca820eea831c04af1c8348dba8a811c349d4482d3d5b9c9e1b9bad",
+      "difficulty": "medium",
+      "path": "cases/assembly-00157"
+    },
+    {
+      "case_id": "assembly-00158",
+      "case_json_sha256": "44ca97ef0e71c22b79e5384224814574ccc8e626b5aebaaf313f6a646866518f",
+      "difficulty": "small",
+      "path": "cases/assembly-00158"
+    },
+    {
+      "case_id": "assembly-00159",
+      "case_json_sha256": "f98c92b30fab33b7c72570cbfe165a4f87d89cefa8ee5ed0f0bc31cb5ece9669",
+      "difficulty": "medium",
+      "path": "cases/assembly-00159"
+    },
+    {
+      "case_id": "assembly-00160",
+      "case_json_sha256": "d04be2ad4b481498b5cffa7838f7c07168515875ba7e91e401edfb26f611a7d2",
+      "difficulty": "complex",
+      "path": "cases/assembly-00160"
+    },
+    {
+      "case_id": "assembly-00161",
+      "case_json_sha256": "232aa513c372fef7dca3bdf44c06fa6844c922ddd0b467a2ea05b64503bea97f",
+      "difficulty": "medium",
+      "path": "cases/assembly-00161"
+    },
+    {
+      "case_id": "assembly-00162",
+      "case_json_sha256": "15e27eef1bb04dcce4cd2ff9f9650cf57c759906c93eb4f724eebdfbef4cda31",
+      "difficulty": "small",
+      "path": "cases/assembly-00162"
+    },
+    {
+      "case_id": "assembly-00163",
+      "case_json_sha256": "3a2bd5ac7f9485cbb27e7abf25134cde5e8950564bd5a5398b47f1bf0932dc81",
+      "difficulty": "complex",
+      "path": "cases/assembly-00163"
+    },
+    {
+      "case_id": "assembly-00164",
+      "case_json_sha256": "adbf1a82f616d9cdf3d445015824f651e9915ff3bd312bf509e29bf28b006036",
+      "difficulty": "complex",
+      "path": "cases/assembly-00164"
+    },
+    {
+      "case_id": "assembly-00165",
+      "case_json_sha256": "ba0087a800ce5fd854d51396919d91db4d6d34b87d128b210eb7424ceeceb6f2",
+      "difficulty": "complex",
+      "path": "cases/assembly-00165"
+    },
+    {
+      "case_id": "assembly-00166",
+      "case_json_sha256": "0f8623d2772bf9c16e78da8c58e16f23acfd1adae42836fab82ad69824914129",
+      "difficulty": "medium",
+      "path": "cases/assembly-00166"
+    },
+    {
+      "case_id": "assembly-00167",
+      "case_json_sha256": "f659fcebd050c101e7c1695e3094f0eb94ee9428bde59dcb98e543c6f5ee3a9f",
+      "difficulty": "small",
+      "path": "cases/assembly-00167"
+    },
+    {
+      "case_id": "assembly-00168",
+      "case_json_sha256": "fe7247f54c38af7ffa4a0b28e1d44fdb7bebce8b126e13bb8447564deba60bfb",
+      "difficulty": "small",
+      "path": "cases/assembly-00168"
+    },
+    {
+      "case_id": "assembly-00169",
+      "case_json_sha256": "2f6e24f87b3f4684e4f2608c68e673fe64ee9dd868c9104d6c91103242c591aa",
+      "difficulty": "small",
+      "path": "cases/assembly-00169"
+    },
+    {
+      "case_id": "assembly-00170",
+      "case_json_sha256": "583649ad3e2979b7fece8fe9f64c614416fbbe4f1e2061d01fc8db72ef8b9b2e",
+      "difficulty": "complex",
+      "path": "cases/assembly-00170"
+    },
+    {
+      "case_id": "assembly-00171",
+      "case_json_sha256": "4b1ef617ab525e52fd5bf9c745ed54886f76ffd6e3fb517f7a1bb19f5e3417bd",
+      "difficulty": "small",
+      "path": "cases/assembly-00171"
+    },
+    {
+      "case_id": "assembly-00172",
+      "case_json_sha256": "6ce97195a55b5b9168f984b65610383962d7f55d18a644c450af5886d76376f2",
+      "difficulty": "complex",
+      "path": "cases/assembly-00172"
+    },
+    {
+      "case_id": "assembly-00173",
+      "case_json_sha256": "7417ad017f1f4542846879abe51310a9bf70106863ad0012eb10ae716e02af27",
+      "difficulty": "small",
+      "path": "cases/assembly-00173"
+    },
+    {
+      "case_id": "assembly-00174",
+      "case_json_sha256": "ec2e7b1cd9735b9cb2bc81b82eeb1b74e3cad899afa02de0454464e692f64893",
+      "difficulty": "small",
+      "path": "cases/assembly-00174"
+    },
+    {
+      "case_id": "assembly-00175",
+      "case_json_sha256": "41aa0b64984145e5e62344a3e60f67f708b2c5cd86099eff52812de9b7d2ba0d",
+      "difficulty": "small",
+      "path": "cases/assembly-00175"
+    },
+    {
+      "case_id": "assembly-00176",
+      "case_json_sha256": "4585d4c183adef7786b922e4470acb52ed3b41a7ec36681cdb37d5469557e900",
+      "difficulty": "small",
+      "path": "cases/assembly-00176"
+    },
+    {
+      "case_id": "assembly-00177",
+      "case_json_sha256": "b0f1dfe8820c3feb6415ffe8f0aba8ed93369ba170067492461e60aa080da5d7",
+      "difficulty": "medium",
+      "path": "cases/assembly-00177"
+    },
+    {
+      "case_id": "assembly-00178",
+      "case_json_sha256": "1e07e90e68c80ad7594a8971db6455dd8fc956dbf1918a011fd4d98bd8bfd059",
+      "difficulty": "small",
+      "path": "cases/assembly-00178"
+    },
+    {
+      "case_id": "assembly-00179",
+      "case_json_sha256": "64dea651302ccc76998745383be234a97ed5812e9b4c366af6b978e8ee5d8a11",
+      "difficulty": "medium",
+      "path": "cases/assembly-00179"
+    },
+    {
+      "case_id": "assembly-00180",
+      "case_json_sha256": "65632ed22d8ef614046106b6c0a8ac3c902aa80f89a27755597b5d4be96d5891",
+      "difficulty": "small",
+      "path": "cases/assembly-00180"
+    },
+    {
+      "case_id": "assembly-00181",
+      "case_json_sha256": "d2adf306a39df931ad3495ca9dfe31848a2b089c4f099fa114aa2e4d1a048f39",
+      "difficulty": "medium",
+      "path": "cases/assembly-00181"
+    },
+    {
+      "case_id": "assembly-00182",
+      "case_json_sha256": "48b304ba2c65ec1ec4443ac39c90ca8727658c5d492278cd5f8b34726fee4e17",
+      "difficulty": "small",
+      "path": "cases/assembly-00182"
+    },
+    {
+      "case_id": "assembly-00183",
+      "case_json_sha256": "290c9b1168c3f6c9793449cc2c9d66bebffe269e96a745e2d8b65bf5ef22fff6",
+      "difficulty": "medium",
+      "path": "cases/assembly-00183"
+    },
+    {
+      "case_id": "assembly-00184",
+      "case_json_sha256": "f1da1c84dec47f0a8d50346cff872737777d661362b1ec6308afaed59eff1a1e",
+      "difficulty": "medium",
+      "path": "cases/assembly-00184"
+    },
+    {
+      "case_id": "assembly-00185",
+      "case_json_sha256": "5abf9bd1434988e166c352db771d83b21d6409c19df29f4dacb1ca9bf49cb1ef",
+      "difficulty": "small",
+      "path": "cases/assembly-00185"
+    },
+    {
+      "case_id": "assembly-00186",
+      "case_json_sha256": "0821562750035d336009ee9742d545ababc72014e8e40b43b296fdd115345e7e",
+      "difficulty": "small",
+      "path": "cases/assembly-00186"
+    },
+    {
+      "case_id": "assembly-00187",
+      "case_json_sha256": "04e0f4093fa448d8a0670eb5a0a0e8af7f1d3020b7d794b595c16564a7208661",
+      "difficulty": "small",
+      "path": "cases/assembly-00187"
+    },
+    {
+      "case_id": "assembly-00188",
+      "case_json_sha256": "7b24b3d2e39acf96e357f86986c84502ce9fc84ceb48a1a5c43b2e161530d784",
+      "difficulty": "small",
+      "path": "cases/assembly-00188"
+    },
+    {
+      "case_id": "assembly-00189",
+      "case_json_sha256": "49ea9fe9c325dabe7907e28e91a0c0246ff5f73cd5ba2db9046cea5c03e72af5",
+      "difficulty": "complex",
+      "path": "cases/assembly-00189"
+    },
+    {
+      "case_id": "assembly-00190",
+      "case_json_sha256": "3fdd8cf144dfbd95dec2e90f84df89c9b09292e94ada59cbca1fd33979307165",
+      "difficulty": "small",
+      "path": "cases/assembly-00190"
+    },
+    {
+      "case_id": "assembly-00191",
+      "case_json_sha256": "0023d0ac915038041aea894fb2c3687c5cf32964c9288782d75db3287ddd7df8",
+      "difficulty": "small",
+      "path": "cases/assembly-00191"
+    },
+    {
+      "case_id": "assembly-00192",
+      "case_json_sha256": "163728a3c7fb11738a45fd2ae0c54896812e215d3d544d35b9c46b2f0c749c9b",
+      "difficulty": "complex",
+      "path": "cases/assembly-00192"
+    },
+    {
+      "case_id": "assembly-00193",
+      "case_json_sha256": "0a7595bab1ed07beaf808671d551ae0ceb74eb739fa221283de0287bdddf44e0",
+      "difficulty": "medium",
+      "path": "cases/assembly-00193"
+    },
+    {
+      "case_id": "assembly-00194",
+      "case_json_sha256": "4d875cfe03c2a3dba842ba825961892eed01c94e89c80bedd4c4ee72f80905e0",
+      "difficulty": "small",
+      "path": "cases/assembly-00194"
+    },
+    {
+      "case_id": "assembly-00195",
+      "case_json_sha256": "5788878f010ebc84ff4542f175057f0a706553f00269ce591f598f1f1a244042",
+      "difficulty": "small",
+      "path": "cases/assembly-00195"
+    },
+    {
+      "case_id": "assembly-00196",
+      "case_json_sha256": "29cca50db57c726f4d0947cf6abf2ac0c6b7bf27337a4266e5d34527fa08cb31",
+      "difficulty": "complex",
+      "path": "cases/assembly-00196"
+    },
+    {
+      "case_id": "assembly-00197",
+      "case_json_sha256": "f3ae8300b281ebe0acebe3d91841c45b4445a6109c42ccfad3c2a02f005b92a0",
+      "difficulty": "small",
+      "path": "cases/assembly-00197"
+    },
+    {
+      "case_id": "assembly-00198",
+      "case_json_sha256": "aeab14e352e4f18c761e6adb589f11338064a410e2982f266e2d95d499f9aeee",
+      "difficulty": "medium",
+      "path": "cases/assembly-00198"
+    },
+    {
+      "case_id": "assembly-00199",
+      "case_json_sha256": "ba17121eb428cce4f67bd182835cbf519144b5891e1b7f4f5b7e2e309fe3e490",
+      "difficulty": "complex",
+      "path": "cases/assembly-00199"
+    },
+    {
+      "case_id": "assembly-00200",
+      "case_json_sha256": "e0a5920fa03b8ae1d1678c9ba42825fab4a59c7a8caaa93edda6b2cdaaaf287b",
+      "difficulty": "complex",
+      "path": "cases/assembly-00200"
+    },
+    {
+      "case_id": "assembly-00201",
+      "case_json_sha256": "0dde08556e1045a6102f56cade0cf9ba257c05768dfcee351e0f7695fa193a55",
+      "difficulty": "medium",
+      "path": "cases/assembly-00201"
+    },
+    {
+      "case_id": "assembly-00202",
+      "case_json_sha256": "bedc021765b062b18e4628740a405fca8b93095f03d8c3e47eb80a7e7dc4ce47",
+      "difficulty": "small",
+      "path": "cases/assembly-00202"
+    },
+    {
+      "case_id": "assembly-00203",
+      "case_json_sha256": "60f218e997bf1c2694ec21dbb85b2f16f015dd7a2c071fd810f2f9a528bd26b2",
+      "difficulty": "small",
+      "path": "cases/assembly-00203"
+    },
+    {
+      "case_id": "assembly-00204",
+      "case_json_sha256": "ab8f0a26b313114991128749690951a4217a2045b9c40a68cc1ed63068585f00",
+      "difficulty": "complex",
+      "path": "cases/assembly-00204"
+    },
+    {
+      "case_id": "assembly-00205",
+      "case_json_sha256": "a587b92f17d5c33324797f219b3ff0907a03cd0d0b0d64a5e0f0cb78a272a9a0",
+      "difficulty": "small",
+      "path": "cases/assembly-00205"
+    },
+    {
+      "case_id": "assembly-00206",
+      "case_json_sha256": "87716b942b47722145a1bcaf0a297f6c164dd9ba7becb27e237208f4c36c8d4b",
+      "difficulty": "small",
+      "path": "cases/assembly-00206"
+    },
+    {
+      "case_id": "assembly-00207",
+      "case_json_sha256": "d57dd896f9d89a3bfa728904948f816a30a157b31f1f4fe3bc4894861b4a7a77",
+      "difficulty": "small",
+      "path": "cases/assembly-00207"
+    },
+    {
+      "case_id": "assembly-00208",
+      "case_json_sha256": "8b5d5e78c7970a8e9a08f94dfd0137fea2996a5e0075ecd918da39db47ae91e3",
+      "difficulty": "medium",
+      "path": "cases/assembly-00208"
+    },
+    {
+      "case_id": "assembly-00209",
+      "case_json_sha256": "6c0df4d9e16f68673abee0749fe1921dd9f66ae657a472d268f6bc5e4f21b34d",
+      "difficulty": "medium",
+      "path": "cases/assembly-00209"
+    },
+    {
+      "case_id": "assembly-00210",
+      "case_json_sha256": "855dd264b7025c0aed08ad042e45ebebbb8977ce354958bf6859774d2c816a9a",
+      "difficulty": "small",
+      "path": "cases/assembly-00210"
+    },
+    {
+      "case_id": "assembly-00211",
+      "case_json_sha256": "7324384d4a5ef12013265c479db1eb37fc242ff9b6fa1eae9467fdf6347bc920",
+      "difficulty": "small",
+      "path": "cases/assembly-00211"
+    },
+    {
+      "case_id": "assembly-00212",
+      "case_json_sha256": "e752bff25e1ed159ad2090df11b70753e562df303e2a646564bee358ec6f0236",
+      "difficulty": "small",
+      "path": "cases/assembly-00212"
+    },
+    {
+      "case_id": "assembly-00213",
+      "case_json_sha256": "1193610c1a8ba7cdc968ef4928d4e27f61f5490d23a36567f140b87a2c6e431b",
+      "difficulty": "small",
+      "path": "cases/assembly-00213"
+    },
+    {
+      "case_id": "assembly-00214",
+      "case_json_sha256": "7082966eb166b805e4d7d4d6138a3aea85baffe9f1f153a474c7a7c1eaa50b65",
+      "difficulty": "complex",
+      "path": "cases/assembly-00214"
+    },
+    {
+      "case_id": "assembly-00215",
+      "case_json_sha256": "1af23fd382c45e125ce7d38f69f8860175219134c51236e8176fc4fcbbc94fe4",
+      "difficulty": "small",
+      "path": "cases/assembly-00215"
+    },
+    {
+      "case_id": "assembly-00216",
+      "case_json_sha256": "c328918d744733c019853bdcb77096a7e606dcb3b6d9454f1ad7cbd2ddc307cf",
+      "difficulty": "complex",
+      "path": "cases/assembly-00216"
+    },
+    {
+      "case_id": "assembly-00217",
+      "case_json_sha256": "40dab648e7a5a9d74919fcde6ac1ecfd6ef56af7ba99a0e89e7d00e67fcc6816",
+      "difficulty": "medium",
+      "path": "cases/assembly-00217"
+    },
+    {
+      "case_id": "assembly-00218",
+      "case_json_sha256": "1c070ebf99aa749e74708a3582349947bf1e792f1258bf2f49f7f6af9655097b",
+      "difficulty": "small",
+      "path": "cases/assembly-00218"
+    },
+    {
+      "case_id": "assembly-00219",
+      "case_json_sha256": "060e18b7152d6f2d699734c9cc8d0a48fb5ff3f7390f2366a0a34c0c5edd040f",
+      "difficulty": "small",
+      "path": "cases/assembly-00219"
+    },
+    {
+      "case_id": "assembly-00220",
+      "case_json_sha256": "e8b87693ec5d9e6c441ac720c4d7c721d78ae566ca9f2f766c339d81a958a44f",
+      "difficulty": "complex",
+      "path": "cases/assembly-00220"
+    },
+    {
+      "case_id": "assembly-00221",
+      "case_json_sha256": "f628a6d851f71a73d2eb0f570bdac07ee83a29a226b862357825fcc1aa97861d",
+      "difficulty": "small",
+      "path": "cases/assembly-00221"
+    },
+    {
+      "case_id": "assembly-00222",
+      "case_json_sha256": "1e2d3bbc0c4fbb86dc204e2f17376ad6d8ccc40099b7e51932e8c2dd6135d0cc",
+      "difficulty": "small",
+      "path": "cases/assembly-00222"
+    },
+    {
+      "case_id": "assembly-00223",
+      "case_json_sha256": "68f62f1c0b7544108e99b22678d9526c15ee9d67fc889db3b2d03b1e91c320e3",
+      "difficulty": "small",
+      "path": "cases/assembly-00223"
+    },
+    {
+      "case_id": "assembly-00224",
+      "case_json_sha256": "9bee1e254cba36f45d20c9bdd6c878c85ac0848830391d9e93eeb61a683e5d5a",
+      "difficulty": "medium",
+      "path": "cases/assembly-00224"
+    },
+    {
+      "case_id": "assembly-00225",
+      "case_json_sha256": "8702df15a96713af9191ec7dd52444f47739e7ee93c85c205ef506d23415fc35",
+      "difficulty": "small",
+      "path": "cases/assembly-00225"
+    },
+    {
+      "case_id": "assembly-00226",
+      "case_json_sha256": "0d3bf4e468470f9eabae01df5749e6c7cc5fa6b8842b9434ef2e6fec2822e15e",
+      "difficulty": "small",
+      "path": "cases/assembly-00226"
+    },
+    {
+      "case_id": "assembly-00227",
+      "case_json_sha256": "4b5e39b1fc4b7018ca986f5e247966ae48a68ce100b1d398ebff3b36d7d00a75",
+      "difficulty": "medium",
+      "path": "cases/assembly-00227"
+    },
+    {
+      "case_id": "assembly-00228",
+      "case_json_sha256": "11b9954db7dfa39b4180d16187e0d8f0611b58853f87620d328f61cea0f0be8c",
+      "difficulty": "medium",
+      "path": "cases/assembly-00228"
+    },
+    {
+      "case_id": "assembly-00229",
+      "case_json_sha256": "a41383937f413b2ea976c2e4eb22a192d82489994e991cc434586dda93e2726b",
+      "difficulty": "medium",
+      "path": "cases/assembly-00229"
+    },
+    {
+      "case_id": "assembly-00230",
+      "case_json_sha256": "7fec3806288899fefbdc392f55bd8c3212417f64cded4e84302ac9102a384aec",
+      "difficulty": "complex",
+      "path": "cases/assembly-00230"
+    },
+    {
+      "case_id": "assembly-00231",
+      "case_json_sha256": "697d729b23e8db25087dcb3e69bdccc6fd8224a41439eff457afddad439988ef",
+      "difficulty": "complex",
+      "path": "cases/assembly-00231"
+    },
+    {
+      "case_id": "assembly-00232",
+      "case_json_sha256": "c7ff954c4a3bc7b9b44e4fcbe4b90a713595a8ef4138cc0b738bc91a278ac775",
+      "difficulty": "small",
+      "path": "cases/assembly-00232"
+    },
+    {
+      "case_id": "assembly-00233",
+      "case_json_sha256": "cc02d2fa7862bd859c380854a4317e4bcce9af5e24028aa7b82f55338dff324b",
+      "difficulty": "complex",
+      "path": "cases/assembly-00233"
+    },
+    {
+      "case_id": "assembly-00234",
+      "case_json_sha256": "6fb7602a4be894c75867ae9bed59997efc7f2d4925fd641dbf8754753314348c",
+      "difficulty": "medium",
+      "path": "cases/assembly-00234"
+    },
+    {
+      "case_id": "assembly-00235",
+      "case_json_sha256": "1c97dc28a37f044532b9ddb9d497c08028f636f52b77e9b909c2814100bfaf59",
+      "difficulty": "complex",
+      "path": "cases/assembly-00235"
+    },
+    {
+      "case_id": "assembly-00236",
+      "case_json_sha256": "595099fb97b3b22cf7b2c6b07924eb8fb6311d37425c610602afbd3a15d1c2e8",
+      "difficulty": "small",
+      "path": "cases/assembly-00236"
+    },
+    {
+      "case_id": "assembly-00237",
+      "case_json_sha256": "5c470cd93551c0cbac74ead38ab2f230d154fca549f0aae45b5a32c05ceba341",
+      "difficulty": "medium",
+      "path": "cases/assembly-00237"
+    },
+    {
+      "case_id": "assembly-00238",
+      "case_json_sha256": "ac25a016da26aa676043135ee54a552853184f8ee37e0c82206ff2d7c07de875",
+      "difficulty": "small",
+      "path": "cases/assembly-00238"
+    },
+    {
+      "case_id": "assembly-00239",
+      "case_json_sha256": "f235627907413bb294d15800c14004480b30866c93d3ebe77c44a34c092a3e5b",
+      "difficulty": "medium",
+      "path": "cases/assembly-00239"
+    },
+    {
+      "case_id": "assembly-00240",
+      "case_json_sha256": "eb9b7279577470663e4fae30bb184b1a0ba1d497a39e0108ddf5aa3ba9fe4ff1",
+      "difficulty": "small",
+      "path": "cases/assembly-00240"
+    },
+    {
+      "case_id": "assembly-00241",
+      "case_json_sha256": "5fdbd8931bb34593bf4ad5d10d075afed56923f29031dd8e56ea2d7ab6d104ff",
+      "difficulty": "medium",
+      "path": "cases/assembly-00241"
+    },
+    {
+      "case_id": "assembly-00242",
+      "case_json_sha256": "20f247878d80bba9a4dd87dd58a6a1830bd1688af16589c5e229e713ce4643a9",
+      "difficulty": "small",
+      "path": "cases/assembly-00242"
+    },
+    {
+      "case_id": "assembly-00243",
+      "case_json_sha256": "15350164214ee06aa56040fbbe539799e54a1f02d4dfdc66d756e9a009174b13",
+      "difficulty": "complex",
+      "path": "cases/assembly-00243"
+    },
+    {
+      "case_id": "assembly-00244",
+      "case_json_sha256": "4f758e24185cf33ebae92ffbde39ad9eb19e7f84f00b77f6ca6090b31ec3ab25",
+      "difficulty": "medium",
+      "path": "cases/assembly-00244"
+    },
+    {
+      "case_id": "assembly-00245",
+      "case_json_sha256": "66d30905cbda012e0904ec12c7b8f9dcd6b74a3e250f9c2649a004ee4c1bfd4b",
+      "difficulty": "small",
+      "path": "cases/assembly-00245"
+    },
+    {
+      "case_id": "assembly-00246",
+      "case_json_sha256": "bc821a1845e01392f2471c95bdf4004a93c938ce50fd32b2c4301e5c25ff1cdb",
+      "difficulty": "small",
+      "path": "cases/assembly-00246"
+    },
+    {
+      "case_id": "assembly-00247",
+      "case_json_sha256": "34536011f2a46bd8b55ea5fc429553ef5dbd2b7d60ac50b1d1fd1f67a7b748ef",
+      "difficulty": "small",
+      "path": "cases/assembly-00247"
+    },
+    {
+      "case_id": "assembly-00248",
+      "case_json_sha256": "c1dc52610247847b200e7782357cb9c0d41a1a2727b8c9188639c6903f91f366",
+      "difficulty": "small",
+      "path": "cases/assembly-00248"
+    },
+    {
+      "case_id": "assembly-00249",
+      "case_json_sha256": "d79874e6073edf491231c49ea61111b83fc6f2868cc77ea888632bdcc9231e0a",
+      "difficulty": "medium",
+      "path": "cases/assembly-00249"
+    },
+    {
+      "case_id": "assembly-00250",
+      "case_json_sha256": "482bd1d3db3865a0d4791a9d2701768de4c53c76459d3b71186be6535d188fb2",
+      "difficulty": "small",
+      "path": "cases/assembly-00250"
+    },
+    {
+      "case_id": "assembly-00251",
+      "case_json_sha256": "c0340a07821aa2512d73f3bc8e0e65676aa53de91e6206981b3a4e109d2450cf",
+      "difficulty": "complex",
+      "path": "cases/assembly-00251"
+    },
+    {
+      "case_id": "assembly-00252",
+      "case_json_sha256": "9d90fbdfde0675a1e12bdb81f25b5037be87905a9692e9d5f13926d7744c19e1",
+      "difficulty": "medium",
+      "path": "cases/assembly-00252"
+    },
+    {
+      "case_id": "assembly-00253",
+      "case_json_sha256": "ea02d2ad6d85178253be1c815fa3ec25499856e7f97e85238d765232cbae91a7",
+      "difficulty": "small",
+      "path": "cases/assembly-00253"
+    },
+    {
+      "case_id": "assembly-00254",
+      "case_json_sha256": "bdac5005b323c36de0ff62a152b7921775053955b1a459b0cfc09997bab640a7",
+      "difficulty": "small",
+      "path": "cases/assembly-00254"
+    },
+    {
+      "case_id": "assembly-00255",
+      "case_json_sha256": "566dca399b4ce5a609cba861394468f679bb85d057b37f41dbf143c9a4602ebd",
+      "difficulty": "complex",
+      "path": "cases/assembly-00255"
+    },
+    {
+      "case_id": "assembly-00256",
+      "case_json_sha256": "931d4e431d7139a81efccda47b0cdc2295cc6b19f87eb9bb8054e6c5b13c675f",
+      "difficulty": "small",
+      "path": "cases/assembly-00256"
+    },
+    {
+      "case_id": "assembly-00257",
+      "case_json_sha256": "e46dcd70c2151fd586d17f47a8cfe24e97ebc438e7f2eb6f6ef02872c85b7c2a",
+      "difficulty": "small",
+      "path": "cases/assembly-00257"
+    },
+    {
+      "case_id": "assembly-00258",
+      "case_json_sha256": "23f77659634fcd09b76423965455ce41fdbe18f486c9a055c544c8f836a29c1f",
+      "difficulty": "small",
+      "path": "cases/assembly-00258"
+    },
+    {
+      "case_id": "assembly-00259",
+      "case_json_sha256": "d043d73da9d109745dcf4b78d113744d14cb79901d0df24a5ebf0cb95c861cb8",
+      "difficulty": "medium",
+      "path": "cases/assembly-00259"
+    },
+    {
+      "case_id": "assembly-00260",
+      "case_json_sha256": "adcbf7204a40d89d26f348be70f543e0473ba7efb34aa6563fbc86040f990eab",
+      "difficulty": "small",
+      "path": "cases/assembly-00260"
+    },
+    {
+      "case_id": "assembly-00261",
+      "case_json_sha256": "a90cf77a9ad7cf3151cd7701972eab819a248a07dcdab19fb47a550e0de0a6d7",
+      "difficulty": "small",
+      "path": "cases/assembly-00261"
+    },
+    {
+      "case_id": "assembly-00262",
+      "case_json_sha256": "9fabcf72e631dc5e04d9c3451dbca2b06fd31263fa4aada4253aa2eed6759a2a",
+      "difficulty": "small",
+      "path": "cases/assembly-00262"
+    },
+    {
+      "case_id": "assembly-00263",
+      "case_json_sha256": "7e46fc6c7423a6585c9c8d23437799e4f5e69c6b954bcd60b79907c9dd04e996",
+      "difficulty": "small",
+      "path": "cases/assembly-00263"
+    },
+    {
+      "case_id": "assembly-00264",
+      "case_json_sha256": "7cd438d6eb3aa8fb1a907eb98d4f536416b08cc6710de6d7234221fa03e6ca57",
+      "difficulty": "small",
+      "path": "cases/assembly-00264"
+    },
+    {
+      "case_id": "assembly-00265",
+      "case_json_sha256": "5ad13ef62b4446631d1855c6337d71a4d6aee805c48a81a4c137f87344f19551",
+      "difficulty": "complex",
+      "path": "cases/assembly-00265"
+    },
+    {
+      "case_id": "assembly-00266",
+      "case_json_sha256": "555e7e9745885468c25981d31a021557382955a00ca4a8f0b8b2eb5b436bc0b6",
+      "difficulty": "small",
+      "path": "cases/assembly-00266"
+    },
+    {
+      "case_id": "assembly-00267",
+      "case_json_sha256": "06fe21db1ba68ad42d8fc7fe92d995534871671b7161ce2f0438d79999d51858",
+      "difficulty": "small",
+      "path": "cases/assembly-00267"
+    },
+    {
+      "case_id": "assembly-00268",
+      "case_json_sha256": "cc5e454407d60045c614609e20ff18ebbe4948fb6ca636d85715e03cd1a7a487",
+      "difficulty": "medium",
+      "path": "cases/assembly-00268"
+    },
+    {
+      "case_id": "assembly-00269",
+      "case_json_sha256": "6faad0951443baf12e545cb43e90646addeccf99a94965525aebcc10a3a9cab4",
+      "difficulty": "complex",
+      "path": "cases/assembly-00269"
+    },
+    {
+      "case_id": "assembly-00270",
+      "case_json_sha256": "9ffe67d824ef2c79a3f2ff91f413722ac68f095232126e5dd19c08ce0c6ef834",
+      "difficulty": "medium",
+      "path": "cases/assembly-00270"
+    },
+    {
+      "case_id": "assembly-00271",
+      "case_json_sha256": "11bef844d955f22029ed5e361cabdef242af8d124a4de5c2f92f8e366f0cea6a",
+      "difficulty": "small",
+      "path": "cases/assembly-00271"
+    },
+    {
+      "case_id": "assembly-00272",
+      "case_json_sha256": "ab5022597bf5455731835653583cc8c76a789826ce411030d3832fd18cfbce0c",
+      "difficulty": "medium",
+      "path": "cases/assembly-00272"
+    },
+    {
+      "case_id": "assembly-00273",
+      "case_json_sha256": "0caf1a71a06436f66401325b80280e22b6ca32ad0fdb155c0bc77a4e49debbb4",
+      "difficulty": "medium",
+      "path": "cases/assembly-00273"
+    },
+    {
+      "case_id": "assembly-00274",
+      "case_json_sha256": "2afb801985304aca65c870a98328bdb7f168856d49b796e6d9e40209551a26f8",
+      "difficulty": "small",
+      "path": "cases/assembly-00274"
+    },
+    {
+      "case_id": "assembly-00275",
+      "case_json_sha256": "4ee1707fc30b9a3547ccc67e0e5af87866fe98c172f0c8779d96fdb39d2843be",
+      "difficulty": "small",
+      "path": "cases/assembly-00275"
+    },
+    {
+      "case_id": "assembly-00276",
+      "case_json_sha256": "3f6c50bf4ddcdd9e791ccb97a211e5737f6081e63522988f6d2a8e65bd5be111",
+      "difficulty": "small",
+      "path": "cases/assembly-00276"
+    },
+    {
+      "case_id": "assembly-00277",
+      "case_json_sha256": "d9806d535ae1cccbf2c603234373dac4608046cfd921cffa700b578bab1c6ab1",
+      "difficulty": "small",
+      "path": "cases/assembly-00277"
+    },
+    {
+      "case_id": "assembly-00278",
+      "case_json_sha256": "0cd62fae6f1e54595543bd9f876a17e06d7c6c90f82ee1cddf59ea0678ed3460",
+      "difficulty": "small",
+      "path": "cases/assembly-00278"
+    },
+    {
+      "case_id": "assembly-00279",
+      "case_json_sha256": "9e675a7c22a92e42a19192d0162fadd17e6f644ef69bc7a7bd0501c7f2a58fd5",
+      "difficulty": "medium",
+      "path": "cases/assembly-00279"
+    },
+    {
+      "case_id": "assembly-00280",
+      "case_json_sha256": "0ea7fa925db129dfd907b1651e5c77f19747d2192fd2f631d91e94aff148e90f",
+      "difficulty": "medium",
+      "path": "cases/assembly-00280"
+    },
+    {
+      "case_id": "assembly-00281",
+      "case_json_sha256": "3629f90f45bb2f6c8259d2b7967c2aeef172e4a2131d202b397d48b05c82969d",
+      "difficulty": "small",
+      "path": "cases/assembly-00281"
+    },
+    {
+      "case_id": "assembly-00282",
+      "case_json_sha256": "053d5bd36ebc6e1c93aae66085cda11e5721f636d1c8b5a3556258e37e20e2dd",
+      "difficulty": "medium",
+      "path": "cases/assembly-00282"
+    },
+    {
+      "case_id": "assembly-00283",
+      "case_json_sha256": "a25262a1561722bb7cb200089125634a62e1472e4492a36c57dd4e39a92085d8",
+      "difficulty": "medium",
+      "path": "cases/assembly-00283"
+    },
+    {
+      "case_id": "assembly-00284",
+      "case_json_sha256": "7679851fd3ec29a2c57e406041d0149056d4c1d0811eead0edced3783a9b9f82",
+      "difficulty": "small",
+      "path": "cases/assembly-00284"
+    },
+    {
+      "case_id": "assembly-00285",
+      "case_json_sha256": "81a4070b9c2f35cefb9dbda1ce06fee22a1389b6297c29280a7392a6a6174a72",
+      "difficulty": "small",
+      "path": "cases/assembly-00285"
+    },
+    {
+      "case_id": "assembly-00286",
+      "case_json_sha256": "6b99d33c26510516edf227c1956e8eaf4920115e8582bed8dfde85fe719debc0",
+      "difficulty": "complex",
+      "path": "cases/assembly-00286"
+    },
+    {
+      "case_id": "assembly-00287",
+      "case_json_sha256": "9b1e37d2eaff9b460ef16a0fb8a20c6b4eef05fd4e765f13b17b5640b9d05340",
+      "difficulty": "small",
+      "path": "cases/assembly-00287"
+    },
+    {
+      "case_id": "assembly-00288",
+      "case_json_sha256": "3348b9413fe0ff04b7f2cfab96728ccdab3e55873f3e99694cb4ff1b35374534",
+      "difficulty": "small",
+      "path": "cases/assembly-00288"
+    },
+    {
+      "case_id": "assembly-00289",
+      "case_json_sha256": "9fb986c31920b69be4965a82ca73ef65380df1e3ebecb32bd3e8ef36ab101dd0",
+      "difficulty": "complex",
+      "path": "cases/assembly-00289"
+    },
+    {
+      "case_id": "assembly-00290",
+      "case_json_sha256": "1df28e50055557397062b34c2d3779d592617a1a83ed3ed5a707d75300e59a47",
+      "difficulty": "complex",
+      "path": "cases/assembly-00290"
+    },
+    {
+      "case_id": "assembly-00291",
+      "case_json_sha256": "beb044288a28fecefc522abdb4798285fdb3a840be18e2620b26f9041fef3a85",
+      "difficulty": "medium",
+      "path": "cases/assembly-00291"
+    },
+    {
+      "case_id": "assembly-00292",
+      "case_json_sha256": "4c34f4839ea8031d0b95da8afb590991bd32b35844c943c52c61dfe005b15b54",
+      "difficulty": "small",
+      "path": "cases/assembly-00292"
+    },
+    {
+      "case_id": "assembly-00293",
+      "case_json_sha256": "a255a00ea0bcd2cef68d9c5c361e1fa05f97d1c1d72a530f081620621aa2aaac",
+      "difficulty": "small",
+      "path": "cases/assembly-00293"
+    },
+    {
+      "case_id": "assembly-00294",
+      "case_json_sha256": "ce27708c16f261f9d2b58c28b6422a75517a9f93bf2a042938e5da38c19eb751",
+      "difficulty": "medium",
+      "path": "cases/assembly-00294"
+    },
+    {
+      "case_id": "assembly-00295",
+      "case_json_sha256": "306287c5ff48c882975c5db418ecf7fb41c89d487213896961315deffecba7df",
+      "difficulty": "small",
+      "path": "cases/assembly-00295"
+    },
+    {
+      "case_id": "assembly-00296",
+      "case_json_sha256": "2dc418c1294493f6ecbe0e031b62e6d96a37e1de62b0635c70ff7727cd1e1a6a",
+      "difficulty": "small",
+      "path": "cases/assembly-00296"
+    },
+    {
+      "case_id": "assembly-00297",
+      "case_json_sha256": "18fda46d899e0987d65b7c20c79caeebe5b94ef9c651519fffa973985ff19732",
+      "difficulty": "medium",
+      "path": "cases/assembly-00297"
+    },
+    {
+      "case_id": "assembly-00298",
+      "case_json_sha256": "5508b0c9093bfa2c4208b3338bbe23702a98f26196d0a106a0aeb9d267ff9c24",
+      "difficulty": "medium",
+      "path": "cases/assembly-00298"
+    },
+    {
+      "case_id": "assembly-00299",
+      "case_json_sha256": "998481ee98177632085565b9874673a31ac1b96aff05b7c9c330dfd3fa5028b7",
+      "difficulty": "medium",
+      "path": "cases/assembly-00299"
+    },
+    {
+      "case_id": "assembly-00300",
+      "case_json_sha256": "4fbe1174ab13654e83787cf33f1dd87ea326868b7fb293d368612eda28ec4b53",
+      "difficulty": "small",
+      "path": "cases/assembly-00300"
+    },
+    {
+      "case_id": "assembly-00301",
+      "case_json_sha256": "8acc367e60d633df09973bd0d30e381770bdb4ca8ad80cc62c380ff234e0cdab",
+      "difficulty": "medium",
+      "path": "cases/assembly-00301"
+    },
+    {
+      "case_id": "assembly-00302",
+      "case_json_sha256": "78463fb7385f6152969cd64da51c1c01e3b2a90ed551a4f6e10f492c63f93c84",
+      "difficulty": "medium",
+      "path": "cases/assembly-00302"
+    },
+    {
+      "case_id": "assembly-00303",
+      "case_json_sha256": "7ab7ffea5f3aec5b21e742c4e7c0fcbc81955c220788f47f5e49a5577a9e0b4f",
+      "difficulty": "small",
+      "path": "cases/assembly-00303"
+    },
+    {
+      "case_id": "assembly-00304",
+      "case_json_sha256": "b6bd3ba6001eec42df752c347e92d5c829a9d8e75351f509e1f4b8232af01205",
+      "difficulty": "small",
+      "path": "cases/assembly-00304"
+    },
+    {
+      "case_id": "assembly-00305",
+      "case_json_sha256": "a7b00e0516a548e0d9564c0cf15f1a025b613ed41aaab66b889aad13c83cbff7",
+      "difficulty": "small",
+      "path": "cases/assembly-00305"
+    },
+    {
+      "case_id": "assembly-00306",
+      "case_json_sha256": "369fca8f828e03dcee91305a3e6411299c4fe7db586cac41c00b3ce88ad1011c",
+      "difficulty": "small",
+      "path": "cases/assembly-00306"
+    },
+    {
+      "case_id": "assembly-00307",
+      "case_json_sha256": "b4fa93bf0ba177d1ed215952ab753a26a9ae53ab1abca935dbc0bf5a19612a30",
+      "difficulty": "complex",
+      "path": "cases/assembly-00307"
+    },
+    {
+      "case_id": "assembly-00308",
+      "case_json_sha256": "886e5b0c6542ac09c4b086337079e5bc2697a9e9831f3936f5cc029bf5df353c",
+      "difficulty": "medium",
+      "path": "cases/assembly-00308"
+    },
+    {
+      "case_id": "assembly-00309",
+      "case_json_sha256": "944dcf7028023c56771aa6184f3d2199b845cebebf4a522e207144624fdf4a55",
+      "difficulty": "small",
+      "path": "cases/assembly-00309"
+    },
+    {
+      "case_id": "assembly-00310",
+      "case_json_sha256": "196332be7334ef8314dd5a30458ff33068dd7372a9d74a3d2a489aebb0191b0a",
+      "difficulty": "small",
+      "path": "cases/assembly-00310"
+    },
+    {
+      "case_id": "assembly-00311",
+      "case_json_sha256": "ad1573063bccb912a86e823833efeeecfc8e67b0c9437af562d80255c31b44c3",
+      "difficulty": "small",
+      "path": "cases/assembly-00311"
+    },
+    {
+      "case_id": "assembly-00312",
+      "case_json_sha256": "27779c2dc3315e52168b4a3d0fb122a99aaf3104ba7be2bac62e49a5bb1b80a7",
+      "difficulty": "medium",
+      "path": "cases/assembly-00312"
+    },
+    {
+      "case_id": "assembly-00313",
+      "case_json_sha256": "f64b9e4642f48bef3b17f8abb12a3352f06d53573b3f84e3717acd3bcb34f336",
+      "difficulty": "medium",
+      "path": "cases/assembly-00313"
+    },
+    {
+      "case_id": "assembly-00314",
+      "case_json_sha256": "3b8ed3cb2ed2f8ca1d828b28be62219c7d6549f3099ed96b3fb64b5bdbea2c23",
+      "difficulty": "small",
+      "path": "cases/assembly-00314"
+    },
+    {
+      "case_id": "assembly-00315",
+      "case_json_sha256": "6bdec9ed12a64c51086c26a60698da50129a73045b9442a8d6f2ab6f24e0c83d",
+      "difficulty": "complex",
+      "path": "cases/assembly-00315"
+    },
+    {
+      "case_id": "assembly-00316",
+      "case_json_sha256": "abc760bf75b4cb85cb5fb985605a86d4425bb191d8f5abebbc060a5f2d73cff0",
+      "difficulty": "complex",
+      "path": "cases/assembly-00316"
+    },
+    {
+      "case_id": "assembly-00317",
+      "case_json_sha256": "c369911ca9198d36d5f9f3d6c0f62b16e917f66f9f9183ce38b78586d071b660",
+      "difficulty": "small",
+      "path": "cases/assembly-00317"
+    },
+    {
+      "case_id": "assembly-00318",
+      "case_json_sha256": "e31c4f2b95707a105689a8d4ce5bf468ff701fe886ef42806998bdeb20136f07",
+      "difficulty": "complex",
+      "path": "cases/assembly-00318"
+    },
+    {
+      "case_id": "assembly-00319",
+      "case_json_sha256": "579f54c1f591dde660ef84846d7b681ecb95f5c8d8439757e7de5cd921c3bf97",
+      "difficulty": "complex",
+      "path": "cases/assembly-00319"
+    },
+    {
+      "case_id": "assembly-00320",
+      "case_json_sha256": "058a36805c65101e8bbeb5a14b4bd4e26c4184758af087ece9a903cdd7965f2e",
+      "difficulty": "small",
+      "path": "cases/assembly-00320"
+    },
+    {
+      "case_id": "assembly-00321",
+      "case_json_sha256": "c2ecbae0ce00c3bf2b5225357dce972a1ca71e33c9c25093346dfe7948a23ab3",
+      "difficulty": "complex",
+      "path": "cases/assembly-00321"
+    },
+    {
+      "case_id": "assembly-00322",
+      "case_json_sha256": "28514c4a67272c6e87ab4a1f78c580ff91cb4e4a4afc6f78cbd5f16e27d1cbba",
+      "difficulty": "complex",
+      "path": "cases/assembly-00322"
+    },
+    {
+      "case_id": "assembly-00323",
+      "case_json_sha256": "fe111deb0e340e72b57898cd21fe2a18404c779e72ba3a591c2b9e52f5753c05",
+      "difficulty": "small",
+      "path": "cases/assembly-00323"
+    },
+    {
+      "case_id": "assembly-00324",
+      "case_json_sha256": "c8d7eb985c95700854f8bafd0c399ca0e48d8c559ef29853ca6c67eba669ef99",
+      "difficulty": "small",
+      "path": "cases/assembly-00324"
+    },
+    {
+      "case_id": "assembly-00325",
+      "case_json_sha256": "1c84053296ad255d36d781d4a5f2b19e74b664a8c3b77b515b8319d1c1ad2a06",
+      "difficulty": "small",
+      "path": "cases/assembly-00325"
+    },
+    {
+      "case_id": "assembly-00326",
+      "case_json_sha256": "e55e8d379f1a924f9736975b7843122682c31492192c7ea2b9afaaad711de240",
+      "difficulty": "complex",
+      "path": "cases/assembly-00326"
+    },
+    {
+      "case_id": "assembly-00327",
+      "case_json_sha256": "b10eaf6425cad77c75b18638f877ce764da1b7f03daafe7476d474aa986c6caa",
+      "difficulty": "small",
+      "path": "cases/assembly-00327"
+    },
+    {
+      "case_id": "assembly-00328",
+      "case_json_sha256": "7933ceb6b66792f1235e280c28734ad162e3ac62b90d8f9ba39de87a4f160255",
+      "difficulty": "medium",
+      "path": "cases/assembly-00328"
+    },
+    {
+      "case_id": "assembly-00329",
+      "case_json_sha256": "49df1b28a2f3be4e1e3a43f8b0b4c83e7e0ae4a62ed38b0b58f4fbc8be257796",
+      "difficulty": "medium",
+      "path": "cases/assembly-00329"
+    },
+    {
+      "case_id": "assembly-00330",
+      "case_json_sha256": "e07a185b46ea37869a1eae4e1a5a99a9a0804a457592cbf943f9a4c9ff908f4b",
+      "difficulty": "complex",
+      "path": "cases/assembly-00330"
+    },
+    {
+      "case_id": "assembly-00331",
+      "case_json_sha256": "5c2b661b896268bb13e45600cf8348cd2cbd90185591f0e7bfab92ca68c4eaf2",
+      "difficulty": "complex",
+      "path": "cases/assembly-00331"
+    },
+    {
+      "case_id": "assembly-00332",
+      "case_json_sha256": "646887f9e5a9430caa88c21fd02493a873493026ac98b369f5123a3410ea9e82",
+      "difficulty": "small",
+      "path": "cases/assembly-00332"
+    },
+    {
+      "case_id": "assembly-00333",
+      "case_json_sha256": "1f69421b81d57faeb2813be8abd3728e74b5c7a35079beee7742f07367640e27",
+      "difficulty": "medium",
+      "path": "cases/assembly-00333"
+    },
+    {
+      "case_id": "assembly-00334",
+      "case_json_sha256": "d9d0dbc3bff4465603c75ccc9b0c7b159a6ea817ed3186834a1336ca2fcdf19d",
+      "difficulty": "small",
+      "path": "cases/assembly-00334"
+    },
+    {
+      "case_id": "assembly-00335",
+      "case_json_sha256": "ea76a7b9e0c421ace695ec36b368d77d0485580412a237cf98a1ce6210d81933",
+      "difficulty": "medium",
+      "path": "cases/assembly-00335"
+    },
+    {
+      "case_id": "assembly-00336",
+      "case_json_sha256": "6a6be30c5532828a57c63e0d1feb2e3c60b6c143e92e19d11f611ae29a0e3c21",
+      "difficulty": "medium",
+      "path": "cases/assembly-00336"
+    },
+    {
+      "case_id": "assembly-00337",
+      "case_json_sha256": "6f45605a1772213bf38973d986d336c656f01f239117ac53461681ba4859e565",
+      "difficulty": "small",
+      "path": "cases/assembly-00337"
+    },
+    {
+      "case_id": "assembly-00338",
+      "case_json_sha256": "afb955cb2ad33a49b74e5e12d53de3a1b21abd2fa5a4edc36b7467842d86f9b1",
+      "difficulty": "small",
+      "path": "cases/assembly-00338"
+    },
+    {
+      "case_id": "assembly-00339",
+      "case_json_sha256": "32ae90e3ae52f70d2ed324cb44127b3421819a14276e0162cef8a7f0126e865f",
+      "difficulty": "small",
+      "path": "cases/assembly-00339"
+    },
+    {
+      "case_id": "assembly-00340",
+      "case_json_sha256": "5dd8461044340318bae5a11950db4388eac9eb56e4cda859c68922fe77c44788",
+      "difficulty": "small",
+      "path": "cases/assembly-00340"
+    },
+    {
+      "case_id": "assembly-00341",
+      "case_json_sha256": "34a7f6112d51d85e6928510bd1a8df3520c3ce8aa407ca012633cea976bd8a06",
+      "difficulty": "medium",
+      "path": "cases/assembly-00341"
+    },
+    {
+      "case_id": "assembly-00342",
+      "case_json_sha256": "4aa2d261531f64b45e9f44a0e4eb548d48f6c859197a5a85f18a992c8583663c",
+      "difficulty": "small",
+      "path": "cases/assembly-00342"
+    },
+    {
+      "case_id": "assembly-00343",
+      "case_json_sha256": "ca069d102ba35709ab7012f0294c56492da70893c8ad34609cddc6aa4a25059e",
+      "difficulty": "medium",
+      "path": "cases/assembly-00343"
+    },
+    {
+      "case_id": "assembly-00344",
+      "case_json_sha256": "d24a1c12e4ac6ef1f84d1e592b5c677a4a6563e9de4a38015b9dd5ed0d64ed70",
+      "difficulty": "medium",
+      "path": "cases/assembly-00344"
+    },
+    {
+      "case_id": "assembly-00345",
+      "case_json_sha256": "858782eb5581f783aad85b17c53e0da6d6edb7f7833a26f68bb3eccce4ae881c",
+      "difficulty": "small",
+      "path": "cases/assembly-00345"
+    },
+    {
+      "case_id": "assembly-00346",
+      "case_json_sha256": "4b70b858edf285d0d85e7629f4aadb91a843ef98e1bb280d66a1e2c5679fd6e4",
+      "difficulty": "small",
+      "path": "cases/assembly-00346"
+    },
+    {
+      "case_id": "assembly-00347",
+      "case_json_sha256": "f3e987ef39d35f09d68ea40fe95fbd34d99d8b355430a33989422cbe841fa1fe",
+      "difficulty": "medium",
+      "path": "cases/assembly-00347"
+    },
+    {
+      "case_id": "assembly-00348",
+      "case_json_sha256": "3cd0699cf1665e82a7adf58831fb321cc23ec5eb0b3179f842730e7c14cb186d",
+      "difficulty": "small",
+      "path": "cases/assembly-00348"
+    },
+    {
+      "case_id": "assembly-00349",
+      "case_json_sha256": "3b50ba1a1c78bf3d6f2ced1acaf27a706edb132afabc9b0eb81c1c51d954d343",
+      "difficulty": "medium",
+      "path": "cases/assembly-00349"
+    },
+    {
+      "case_id": "assembly-00350",
+      "case_json_sha256": "f1466c0ba3dee29c4d8c1370a21b9564ceceb25c4ad3205a4edc3ac7be45b60f",
+      "difficulty": "small",
+      "path": "cases/assembly-00350"
+    },
+    {
+      "case_id": "assembly-00351",
+      "case_json_sha256": "e5f0f11a5006338b5f7425afcc971b878d87f53bb71c0b8084a7c2488c7b3dc7",
+      "difficulty": "small",
+      "path": "cases/assembly-00351"
+    },
+    {
+      "case_id": "assembly-00352",
+      "case_json_sha256": "95d3f22a3deda4e3ba2a233f21be24416568d48899d692c01ea838e520a15704",
+      "difficulty": "small",
+      "path": "cases/assembly-00352"
+    },
+    {
+      "case_id": "assembly-00353",
+      "case_json_sha256": "dbf60eb3cdb9dc5f00bfaab8e4791cc700d6fbb66591e660ab6487e6fc86f444",
+      "difficulty": "complex",
+      "path": "cases/assembly-00353"
+    },
+    {
+      "case_id": "assembly-00354",
+      "case_json_sha256": "8e75758b5cacf04b1b4a8bf48f57c6ae70447f2f0ced7968cb589c6a11b83228",
+      "difficulty": "medium",
+      "path": "cases/assembly-00354"
+    },
+    {
+      "case_id": "assembly-00355",
+      "case_json_sha256": "27ce0668a151abecb004f98f8420ea3ea6b8cf0d43866e6943d51b1cab00b390",
+      "difficulty": "complex",
+      "path": "cases/assembly-00355"
+    },
+    {
+      "case_id": "assembly-00356",
+      "case_json_sha256": "550f44549697db25844caa0ee0648f1ae90f0d319c16154ba56ee851766b0841",
+      "difficulty": "complex",
+      "path": "cases/assembly-00356"
+    },
+    {
+      "case_id": "assembly-00357",
+      "case_json_sha256": "636c21971e5a887ff4c7728d59b3c4b2feb5181f34b41b7a499ddcc68ec5edae",
+      "difficulty": "small",
+      "path": "cases/assembly-00357"
+    },
+    {
+      "case_id": "assembly-00358",
+      "case_json_sha256": "2df2991e250f0dc36724075749e0b6ef50f6220299eedaa7a8c49d39597e1f50",
+      "difficulty": "complex",
+      "path": "cases/assembly-00358"
+    },
+    {
+      "case_id": "assembly-00359",
+      "case_json_sha256": "738fc1adc739f7786661c9065d552b335c43dd8a4d3d47d9ad4e0b5fedbbb07b",
+      "difficulty": "medium",
+      "path": "cases/assembly-00359"
+    },
+    {
+      "case_id": "assembly-00360",
+      "case_json_sha256": "7219e7d9ed2ecc6fe8e50681dcfe68e9bc05173bc6fd67f755843faea38993d9",
+      "difficulty": "small",
+      "path": "cases/assembly-00360"
+    },
+    {
+      "case_id": "assembly-00361",
+      "case_json_sha256": "864d529543519ad971569eaf557725323586b2cb30761c10fc3de8696974418a",
+      "difficulty": "small",
+      "path": "cases/assembly-00361"
+    },
+    {
+      "case_id": "assembly-00362",
+      "case_json_sha256": "265caad3ab5e05fe5da4564d3af5ec3ba30818d86259b04ed9b91f9c42604b4d",
+      "difficulty": "small",
+      "path": "cases/assembly-00362"
+    },
+    {
+      "case_id": "assembly-00363",
+      "case_json_sha256": "e82e03438118c1689eba533d1ccf5dfad02e4020169b2ec2ee1d778791a6abbe",
+      "difficulty": "complex",
+      "path": "cases/assembly-00363"
+    },
+    {
+      "case_id": "assembly-00364",
+      "case_json_sha256": "cea9723c1047711880fd7fcb2d88aab9661a19430e556d6e278c6dd9e7fb1ebe",
+      "difficulty": "small",
+      "path": "cases/assembly-00364"
+    },
+    {
+      "case_id": "assembly-00365",
+      "case_json_sha256": "d892609d70b20bfe4663b96527e99859e178ebf1e79eb1842477fbd0ca662271",
+      "difficulty": "small",
+      "path": "cases/assembly-00365"
+    },
+    {
+      "case_id": "assembly-00366",
+      "case_json_sha256": "9519aa255fc9d413477fc3445626cc9e94552907d2729afd717cbda18da81ab1",
+      "difficulty": "small",
+      "path": "cases/assembly-00366"
+    },
+    {
+      "case_id": "assembly-00367",
+      "case_json_sha256": "12830bd1a154fb00ed6f0a20848f6051b6114533a8c02039d0bc4f0d2f577aaf",
+      "difficulty": "complex",
+      "path": "cases/assembly-00367"
+    },
+    {
+      "case_id": "assembly-00368",
+      "case_json_sha256": "49a42fd8295d8f0b50573e4cf285638319b9ed7341699e6531333fd5361123db",
+      "difficulty": "small",
+      "path": "cases/assembly-00368"
+    },
+    {
+      "case_id": "assembly-00369",
+      "case_json_sha256": "19d426eee7777ec148865de08d963e188751afda2d8cbeb9b31588b8f038c088",
+      "difficulty": "medium",
+      "path": "cases/assembly-00369"
+    },
+    {
+      "case_id": "assembly-00370",
+      "case_json_sha256": "c299afd04b47e46d5cb36456c8c45f723002e0bac8f7a3ab047bb456857ab16c",
+      "difficulty": "small",
+      "path": "cases/assembly-00370"
+    },
+    {
+      "case_id": "assembly-00371",
+      "case_json_sha256": "65b150a0dbe1d351e833470e4fc77b0871579c3b17de65ed91d1d74ad6b33fb8",
+      "difficulty": "small",
+      "path": "cases/assembly-00371"
+    },
+    {
+      "case_id": "assembly-00372",
+      "case_json_sha256": "4741e3127a8ae9d13b9370b6b3d9f456313bf6433e5759b18365688df42ac6c8",
+      "difficulty": "small",
+      "path": "cases/assembly-00372"
+    },
+    {
+      "case_id": "assembly-00373",
+      "case_json_sha256": "2d392356d4aa54bda89cfa0b375be0e0def2e0be98bd75cb9cc73d5dad065cf5",
+      "difficulty": "small",
+      "path": "cases/assembly-00373"
+    },
+    {
+      "case_id": "assembly-00374",
+      "case_json_sha256": "da6d081c99a625efca82e8dcb67d68c0c86b93cd03df089ec71d7564ace08d62",
+      "difficulty": "small",
+      "path": "cases/assembly-00374"
+    },
+    {
+      "case_id": "assembly-00375",
+      "case_json_sha256": "13bbfbb8c4ff7d8f60936915db35fc4b99227473174e4f418952e59e2437150c",
+      "difficulty": "small",
+      "path": "cases/assembly-00375"
+    },
+    {
+      "case_id": "assembly-00376",
+      "case_json_sha256": "d650ba718c7ac483b614c2788d3ca0326950f918a6da98e87ecbbe75049a410e",
+      "difficulty": "small",
+      "path": "cases/assembly-00376"
+    },
+    {
+      "case_id": "assembly-00377",
+      "case_json_sha256": "88cfbb8bfb542a5bf3a9415a98085581ba9d5ea8713ca02303dfc685e32e2d56",
+      "difficulty": "medium",
+      "path": "cases/assembly-00377"
+    },
+    {
+      "case_id": "assembly-00378",
+      "case_json_sha256": "0b3153844faab5dba62387b666a2591c570311a8d26c66329895da1510045306",
+      "difficulty": "medium",
+      "path": "cases/assembly-00378"
+    },
+    {
+      "case_id": "assembly-00379",
+      "case_json_sha256": "e52f9ecf62ad4a96c0e451f46539916c8d5d5da5a2ece698a797c47042846716",
+      "difficulty": "small",
+      "path": "cases/assembly-00379"
+    },
+    {
+      "case_id": "assembly-00380",
+      "case_json_sha256": "b029a7658669789a6b53a621a303b0567c2af8709d87fdd17c7c1da9e53f3efa",
+      "difficulty": "small",
+      "path": "cases/assembly-00380"
+    },
+    {
+      "case_id": "assembly-00381",
+      "case_json_sha256": "68ac6410169d3bf167107ada3d86661b87b1bfb4c3b5572867b713f11feae745",
+      "difficulty": "small",
+      "path": "cases/assembly-00381"
+    },
+    {
+      "case_id": "assembly-00382",
+      "case_json_sha256": "c5b9a85f34e466fc84a83d9c33191ba6f6501e749a9e35bae925d4828c330f8c",
+      "difficulty": "small",
+      "path": "cases/assembly-00382"
+    },
+    {
+      "case_id": "assembly-00383",
+      "case_json_sha256": "6f3f0f441755795e7f5e34669835b4c5071c255a7d86c275b8b4c29618348a84",
+      "difficulty": "medium",
+      "path": "cases/assembly-00383"
+    },
+    {
+      "case_id": "assembly-00384",
+      "case_json_sha256": "55aa093a3ba8a17bd453ea3ece8d660df57c9d1e7982732b1a2cb730f2df8663",
+      "difficulty": "medium",
+      "path": "cases/assembly-00384"
+    },
+    {
+      "case_id": "assembly-00385",
+      "case_json_sha256": "54573ae33f5744d67033dd79f25391da7d7aedc34dea4069d8f37bfd7325e74f",
+      "difficulty": "small",
+      "path": "cases/assembly-00385"
+    },
+    {
+      "case_id": "assembly-00386",
+      "case_json_sha256": "d3e261176ac9a76c882fd51d6f1fdae48339b86e6b4bcbff11a4665d363e49eb",
+      "difficulty": "complex",
+      "path": "cases/assembly-00386"
+    },
+    {
+      "case_id": "assembly-00387",
+      "case_json_sha256": "10b8867eedf2f160020a3e1845dd2c73a1a53deac99034534b9ab99975951513",
+      "difficulty": "small",
+      "path": "cases/assembly-00387"
+    },
+    {
+      "case_id": "assembly-00388",
+      "case_json_sha256": "a47d8d6a0b381e4f22936ad2216882f553404c3e9b79f408469c8c70f156eb89",
+      "difficulty": "medium",
+      "path": "cases/assembly-00388"
+    },
+    {
+      "case_id": "assembly-00389",
+      "case_json_sha256": "8220b38263c284b6ff7ccc7b301e5c362384a61e4669364389ab8b5e77c68fd1",
+      "difficulty": "complex",
+      "path": "cases/assembly-00389"
+    },
+    {
+      "case_id": "assembly-00390",
+      "case_json_sha256": "9a2634211def4049d0c998220a3fc82ba0d08ab7939f11601898097a8824a40f",
+      "difficulty": "medium",
+      "path": "cases/assembly-00390"
+    },
+    {
+      "case_id": "assembly-00391",
+      "case_json_sha256": "4d8a299637cb5f55ff7a975b73b0a938450abf413d4129a3c1dcaadf10af80c8",
+      "difficulty": "complex",
+      "path": "cases/assembly-00391"
+    },
+    {
+      "case_id": "assembly-00392",
+      "case_json_sha256": "ba0014d3e823eda75879759edb99df9988f56ce0155d8219059a6984c84b1db0",
+      "difficulty": "small",
+      "path": "cases/assembly-00392"
+    },
+    {
+      "case_id": "assembly-00393",
+      "case_json_sha256": "079e04b5225b1b330d5acf14f2f860ff33c0e4978b33d0fe033c30230d1ed704",
+      "difficulty": "complex",
+      "path": "cases/assembly-00393"
+    },
+    {
+      "case_id": "assembly-00394",
+      "case_json_sha256": "26d942be00aaffed2e7d8de7599db76d528e206b005ed75b9c35e41f83f11220",
+      "difficulty": "small",
+      "path": "cases/assembly-00394"
+    },
+    {
+      "case_id": "assembly-00395",
+      "case_json_sha256": "09dd8da4d6777aefa9eed3eba062c6cf61fe673cfe4831ccbe01802509998608",
+      "difficulty": "complex",
+      "path": "cases/assembly-00395"
+    },
+    {
+      "case_id": "assembly-00396",
+      "case_json_sha256": "79df9f909a277278122ff520acf0114201f6a5f9f50e7de631fe8ca9556ed44b",
+      "difficulty": "small",
+      "path": "cases/assembly-00396"
+    },
+    {
+      "case_id": "assembly-00397",
+      "case_json_sha256": "b52fcd18f4417f997b7d626b3b6da53b155d78da11c37bc5269f9ef3b2b9aba8",
+      "difficulty": "medium",
+      "path": "cases/assembly-00397"
+    },
+    {
+      "case_id": "assembly-00398",
+      "case_json_sha256": "342b4139f94e52c0697e9e1fa37217190013e9538e2009d7c13e5a213900292e",
+      "difficulty": "small",
+      "path": "cases/assembly-00398"
+    },
+    {
+      "case_id": "assembly-00399",
+      "case_json_sha256": "99ab4b70026797f363713ac4507d1cb2c21c0104df4dccf519faaa4dea180ea1",
+      "difficulty": "small",
+      "path": "cases/assembly-00399"
+    },
+    {
+      "case_id": "assembly-00400",
+      "case_json_sha256": "2e53a2b4d94842d6681940df3c0238bc2e610173c57935789b37522c73af5586",
+      "difficulty": "medium",
+      "path": "cases/assembly-00400"
+    },
+    {
+      "case_id": "assembly-00401",
+      "case_json_sha256": "88f351d897d91198b806b735acb1893da0489876cbf53e845c0c09debbc21d03",
+      "difficulty": "complex",
+      "path": "cases/assembly-00401"
+    },
+    {
+      "case_id": "assembly-00402",
+      "case_json_sha256": "05a2e103daf0252e4b975cca207f01c3ad8665001fe872148914f285816c5cec",
+      "difficulty": "small",
+      "path": "cases/assembly-00402"
+    },
+    {
+      "case_id": "assembly-00403",
+      "case_json_sha256": "555e4da97edcd93545cb87f0974a5ca3830e806c897c7eaa183771757f06e928",
+      "difficulty": "medium",
+      "path": "cases/assembly-00403"
+    },
+    {
+      "case_id": "assembly-00404",
+      "case_json_sha256": "408903f3a0a5f55eb1747650608c0619239a83967483b47bd8188cd6f3f0ca74",
+      "difficulty": "medium",
+      "path": "cases/assembly-00404"
+    },
+    {
+      "case_id": "assembly-00405",
+      "case_json_sha256": "c3730877c400a84912d5533ff5f5d98c30da829fda1fac388b43a5899b6fd5d6",
+      "difficulty": "complex",
+      "path": "cases/assembly-00405"
+    },
+    {
+      "case_id": "assembly-00406",
+      "case_json_sha256": "c06d73a9e318a138b07a365ff698efc515667b66d3d500997dd6e212fd9fefdf",
+      "difficulty": "small",
+      "path": "cases/assembly-00406"
+    },
+    {
+      "case_id": "assembly-00407",
+      "case_json_sha256": "42bb9f7b050fce3d7c409747399e28e357a200d2836569d9fc0b3a9b9810eecc",
+      "difficulty": "medium",
+      "path": "cases/assembly-00407"
+    },
+    {
+      "case_id": "assembly-00408",
+      "case_json_sha256": "f7328009d548bd932c2a71dbc6dab3487a1db2b258ed0d1cc39fe09e3b2af8b6",
+      "difficulty": "small",
+      "path": "cases/assembly-00408"
+    },
+    {
+      "case_id": "assembly-00409",
+      "case_json_sha256": "1f778735f85e204af0ec7a0835c467f28afb90076d62e22c93bd839a65d0b6eb",
+      "difficulty": "small",
+      "path": "cases/assembly-00409"
+    },
+    {
+      "case_id": "assembly-00410",
+      "case_json_sha256": "413887505fd91190143c187f24b177fcba6db787fbcf093a51b9f7152820896c",
+      "difficulty": "small",
+      "path": "cases/assembly-00410"
+    },
+    {
+      "case_id": "assembly-00411",
+      "case_json_sha256": "ae4082091680e679a2b9d79c3ac6a96fec7056ef48856a6f999fa38ce441d1af",
+      "difficulty": "small",
+      "path": "cases/assembly-00411"
+    }
+  ],
+  "dataset_id": "complete-assemblies",
+  "difficulty": {
+    "counts": {
+      "complex": 84,
+      "medium": 120,
+      "small": 207
+    },
+    "definition": "part occurrence count: small 2-5, medium 6-15, complex 16+"
+  },
+  "display_name": "Complete Assemblies",
+  "license": {
+    "name": "Fusion 360 Gallery Dataset Public License (non-commercial research)",
+    "path": "../FUSION360GALLERY_LICENSE.md"
+  },
+  "materialization": {
+    "hardlink": 5045
+  },
+  "schema": "mate-cad-dataset-1.0",
+  "task_ids": [
+    "text-to-assembly",
+    "image-to-assembly",
+    "given-step-to-assembly"
+  ],
+  "text_profiles": {
+    "available": [
+      "natural-text",
+      "engineering-text"
+    ],
+    "default": "natural-text"
+  }
+}

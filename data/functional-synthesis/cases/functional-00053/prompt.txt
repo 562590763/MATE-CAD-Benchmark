@@ -1,0 +1,32 @@
+Generate one shared rotary input with independently parameterized belt, rack_pinion, rack_pinion output branches. Preserve every branch law under hidden drive, ratio, and layout changes.
+
+Required components:
+- base: grounded support
+- driver: shared rotary input
+- output_1: independent rotary output branch
+- output_2: independent linear output branch
+- output_3: independent linear output branch
+
+Required joint or relation types: belt, prismatic, rack_pinion, revolute.
+
+Parameters:
+- layout_scale: default 1.0 ratio; must remain valid from 0.8 to 1.25.
+- ratio_1: default 1.6 ratio; must remain valid from 1.2 to 2.4.
+- ratio_2: default 1.7 ratio; must remain valid from 1.2 to 2.4.
+- ratio_3: default 1.5 ratio; must remain valid from 1.2 to 2.4.
+
+Driven inputs:
+- input_angle: default 0.0 degree; tested from -45.0 to 45.0.
+
+Behavior requirements:
+- compiled independent rotary branch law (tolerance 1e-06).
+- branch centerline preserves radial pitch layout and scale (tolerance 1e-06).
+- branch centerline preserves radial pitch layout and scale (tolerance 1e-06).
+- compiled independent rotary-to-linear branch law (tolerance 1e-06).
+- branch centerline preserves radial pitch layout and scale (tolerance 1e-06).
+- branch centerline preserves radial pitch layout and scale (tolerance 1e-06).
+- compiled independent rotary-to-linear branch law (tolerance 1e-06).
+- branch centerline preserves radial pitch layout and scale (tolerance 1e-06).
+- branch centerline preserves radial pitch layout and scale (tolerance 1e-06).
+
+Collision requirement: unintended penetration must not exceed 0.01 in the contract's normalized units.

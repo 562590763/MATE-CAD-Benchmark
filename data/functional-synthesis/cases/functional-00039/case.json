@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00039",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "medium",
+  "files": {
+    "contract": {
+      "bytes": 9038,
+      "path": "contract.json",
+      "sha256": "1b784dd8a9dd81438a00c841bf471f81af5ee807cf47e8f75f93c761e4c2c81f"
+    },
+    "prompt": {
+      "bytes": 1437,
+      "path": "prompt.txt",
+      "sha256": "6665fb70230d424157c75db1c58927bc868cc7d14837033f770dfceff30be632"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_gear_gear_rack_pinion"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

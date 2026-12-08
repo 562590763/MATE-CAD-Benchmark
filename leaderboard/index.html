@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the MATE-CAD benchmark datasets, scoring code, and language model leaderboard for mechanical CAD assemblies.">
+  <title>MATE-CAD: Mechanical Assembly Testing and Evaluation for CAD Generation</title>
+  <link rel="stylesheet" href="style.css?v=2f239943e09e">
+  <script type="module" src="board.js?v=96a3b6ae239c"></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="container" aria-label="Main">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>MATE<span class="brand-dash">–</span>CAD</a>
+      <div class="header-links">
+        <span class="paper-link">arXiv</span>
+        <a class="repo-link" href="https://github.com/562590763/MATE-CAD-Benchmark">Repository <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero" aria-labelledby="title">
+      <div class="drawing" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1 id="title">MATE<span>-CAD</span></h1>
+        <p class="paper-title">Mechanical Assembly Testing and Evaluation for CAD Generation</p>
+        <p class="standfirst">A benchmark for reconstructing CAD assemblies from text or images and generating mechanisms from behavior specifications.</p>
+        <nav class="section-links" aria-label="On this page">
+          <a class="action action-primary" href="#leaderboard">Leaderboard</a>
+          <a class="action" href="#datasets">Datasets</a>
+          <a class="action" href="#scoring">Scoring</a>
+        </nav>
+      </div>
+      <dl class="spotlight" aria-label="Leading results">
+        <div><dt>Highest mean AQS</dt><dd><strong id="top-aqs">—</strong><span id="top-aqs-model"></span></dd></div>
+        <div><dt>Highest success rate</dt><dd><strong id="top-suc">—</strong><span id="top-suc-model"></span></dd></div>
+        <div><dt>Cases per model</dt><dd><strong id="case-count">—</strong><span>Complete Assemblies</span></dd></div>
+      </dl>
+    </section>
+    <section class="page-section" id="leaderboard" aria-labelledby="leaderboard-title">
+      <header class="section-heading">
+        <h2 id="leaderboard-title">Model leaderboard</h2>
+        <p>All models use CAD-Agent, Engineering-Text, and SimpleCADAPI on the same 200 Complete Assemblies cases.</p>
+      </header>
+      <div class="board">
+        <div class="toolbar">
+          <p class="caption" id="metric-caption">Mean Assembly Quality Score over valid final assemblies.</p>
+          <label class="search"><span class="search-icon" aria-hidden="true"></span><input id="model-search" type="search" placeholder="Find a model" aria-label="Filter models by name"></label>
+          <a class="download" href="leaderboard.csv" download>Download CSV <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="table-scroll">
+          <table aria-describedby="metric-caption">
+            <thead><tr>
+              <th scope="col">Rank</th><th scope="col">Model</th>
+              <th scope="col" aria-sort="descending">Mean AQS</th>
+              <th scope="col">SUC</th>
+            </tr></thead>
+            <tbody id="rankings"></tbody>
+          </table>
+        </div>
+        <p class="notice" id="notice" role="status">Loading benchmark results…</p>
+      </div>
+      <p class="metric-note">AQS summarizes part geometry, connectivity, relative pose, physical feasibility, and joint motion. SUC is the success rate over all requested cases.</p>
+    </section>
+    <section class="page-section" id="datasets" aria-labelledby="datasets-title">
+      <header class="section-heading">
+        <h2 id="datasets-title">Datasets</h2>
+        <a class="text-link" href="https://github.com/562590763/MATE-CAD-Benchmark/blob/main/docs/download.md">Download and verification guide <span aria-hidden="true">↗</span></a>
+      </header>
+      <div class="dataset-grid">
+        <article class="dataset-card">
+          <p class="case-total"><strong>411</strong> cases</p>
+          <h3>Complete Assemblies</h3>
+          <p>Natural and engineering descriptions, input images, reference STEP files, and scoring parameters.</p>
+          <a class="text-link" href="https://github.com/562590763/MATE-CAD-Benchmark/releases/download/v0.1.0/mate-cad-complete-assemblies.zip" aria-label="Download Complete Assemblies ZIP">Download ZIP <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="dataset-card">
+          <p class="case-total"><strong>2,668</strong> cases</p>
+          <h3>Pairwise Assemblies</h3>
+          <p>Two-part reconstruction from text, with reference STEP files and valid joint alternatives for scoring.</p>
+          <a class="text-link" href="https://github.com/562590763/MATE-CAD-Benchmark/releases/download/v0.1.0/mate-cad-pairwise-assemblies.zip" aria-label="Download Pairwise Assemblies ZIP">Download ZIP <span aria-hidden="true">↓</span></a>
+        </article>
+        <article class="dataset-card">
+          <p class="case-total"><strong>57</strong> cases</p>
+          <h3>Functional Synthesis</h3>
+          <p>Prompts and executable behavior contracts that test a mechanism under changes in parameters and drives.</p>
+          <a class="text-link" href="https://github.com/562590763/MATE-CAD-Benchmark/tree/main/data/functional-synthesis">Browse cases <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="page-section scoring-panel" id="scoring" aria-labelledby="scoring-title">
+      <div class="section-heading">
+        <h2 id="scoring-title">Scoring</h2>
+        <p>Run an included CAD program and score its part geometry, connectivity, relative poses, physical feasibility, and joint motion.</p>
+      </div>
+      <div class="section-links">
+        <a class="action action-primary" href="https://github.com/562590763/MATE-CAD-Benchmark/blob/main/docs/quickstart.md">Quickstart <span aria-hidden="true">↗</span></a>
+        <a class="action" href="https://github.com/562590763/MATE-CAD-Benchmark/tree/main/src/mate_cad">Scoring code <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/562590763/MATE-CAD-Benchmark/blob/main/docs/benchmark/evaluation.md">Evaluation protocol <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <footer class="page-footer">
+      <a href="https://github.com/562590763/MATE-CAD-Benchmark/blob/main/LICENSE">Code license</a>
+      <a href="https://github.com/562590763/MATE-CAD-Benchmark/blob/main/data/FUSION360GALLERY_LICENSE.md">Assembly data license</a>
+    </footer>
+  </main>
+</body>
+</html>

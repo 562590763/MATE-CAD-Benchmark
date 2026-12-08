@@ -1,0 +1,315 @@
+{
+  "assertions": [
+    {
+      "assertion_id": "output_1_motion",
+      "constant": 0.0,
+      "description": "compiled independent rotary branch law",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_1.rotation_z_degrees",
+              "source": "observable"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.0,
+          "refs": [
+            {
+              "name": "input_angle",
+              "source": "drive"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "output_1_layout_x",
+      "constant": 0.0,
+      "description": "branch centerline preserves radial pitch layout and scale",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_1.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -28.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "output_1_layout_y",
+      "constant": 0.0,
+      "description": "branch centerline preserves radial pitch layout and scale",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_1.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -0.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -0.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "output_2_motion",
+      "constant": 0.0,
+      "description": "compiled independent rotary branch law",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_2.rotation_z_degrees",
+              "source": "observable"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "input_angle",
+              "source": "drive"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "output_2_layout_x",
+      "constant": 0.0,
+      "description": "branch centerline preserves radial pitch layout and scale",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_2.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 16.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": 8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "output_2_layout_y",
+      "constant": 0.0,
+      "description": "branch centerline preserves radial pitch layout and scale",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_2.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.959434878635765e-15,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -9.797174393178826e-16,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    }
+  ],
+  "case_id": "functional-00043",
+  "collision": {
+    "excluded_pairs": [
+      [
+        "base",
+        "driver"
+      ],
+      [
+        "base",
+        "output_1"
+      ],
+      [
+        "base",
+        "output_2"
+      ]
+    ],
+    "max_allowed_penetration": 0.01,
+    "required": true
+  },
+  "description": "Generate one shared rotary input with independently parameterized belt, gear output branches. Preserve every branch law under hidden drive, ratio, and layout changes.",
+  "drives": [
+    {
+      "default": 0.0,
+      "name": "input_angle",
+      "test_range": {
+        "lower": -45.0,
+        "upper": 45.0
+      },
+      "unit": "degree"
+    }
+  ],
+  "metadata": {
+    "branch_count": 2,
+    "branch_kinds": [
+      "belt",
+      "gear"
+    ],
+    "generator": "branched-mechanism-grammar-v1",
+    "motion_domain_changes": 0,
+    "sign_reversals": 1,
+    "topology": "branch",
+    "track": "functional-synthesis"
+  },
+  "parameters": [
+    {
+      "default": 1.0,
+      "name": "layout_scale",
+      "test_range": {
+        "lower": 0.8,
+        "upper": 1.25
+      },
+      "unit": "ratio"
+    },
+    {
+      "default": 1.6,
+      "name": "ratio_1",
+      "test_range": {
+        "lower": 1.2,
+        "upper": 2.4
+      },
+      "unit": "ratio"
+    },
+    {
+      "default": 1.7,
+      "name": "ratio_2",
+      "test_range": {
+        "lower": 1.2,
+        "upper": 2.4
+      },
+      "unit": "ratio"
+    }
+  ],
+  "required_components": [
+    {
+      "component_id": "base",
+      "role": "grounded support"
+    },
+    {
+      "component_id": "driver",
+      "role": "shared rotary input"
+    },
+    {
+      "component_id": "output_1",
+      "role": "independent rotary output branch"
+    },
+    {
+      "component_id": "output_2",
+      "role": "independent rotary output branch"
+    }
+  ],
+  "required_constraint_kinds": [
+    "belt",
+    "gear",
+    "revolute"
+  ]
+}

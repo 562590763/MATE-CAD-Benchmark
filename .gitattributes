@@ -1,0 +1,2 @@
+# Preserve the original bytes of assets covered by the dataset manifests.
+/data/** -text

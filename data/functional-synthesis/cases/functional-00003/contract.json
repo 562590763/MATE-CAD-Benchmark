@@ -1,0 +1,439 @@
+{
+  "assertions": [
+    {
+      "assertion_id": "driver_layout_x",
+      "constant": 0.0,
+      "description": "driver centerline follows the declared layout scale",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "driver.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -15.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "stage_1_layout_x",
+      "constant": 0.0,
+      "description": "adjacent component centerlines preserve scaled pitch layout",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_1.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.0,
+          "refs": [
+            {
+              "name": "driver.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -20.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "stage_1_rotary_motion",
+      "constant": 0.0,
+      "description": "compiled cumulative rotary transfer law",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_1.rotation_z_degrees",
+              "source": "observable"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.0,
+          "refs": [
+            {
+              "name": "input_angle",
+              "source": "drive"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "stage_2_layout_x",
+      "constant": 0.0,
+      "description": "adjacent component centerlines preserve scaled pitch layout",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_2.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.0,
+          "refs": [
+            {
+              "name": "output_1.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -20.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "stage_2_rotary_motion",
+      "constant": 0.0,
+      "description": "compiled cumulative rotary transfer law",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_2.rotation_z_degrees",
+              "source": "observable"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.0,
+          "refs": [
+            {
+              "name": "input_angle",
+              "source": "drive"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "stage_3_layout_x",
+      "constant": 0.0,
+      "description": "adjacent component centerlines preserve scaled pitch layout",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_3.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.0,
+          "refs": [
+            {
+              "name": "output_2.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -8.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_3",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -20.0,
+          "refs": [
+            {
+              "name": "layout_scale",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "stage_3_rotary_motion",
+      "constant": 0.0,
+      "description": "compiled cumulative rotary transfer law",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "output_3.rotation_z_degrees",
+              "source": "observable"
+            },
+            {
+              "name": "ratio_1",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_2",
+              "source": "parameter"
+            },
+            {
+              "name": "ratio_3",
+              "source": "parameter"
+            }
+          ]
+        },
+        {
+          "coefficient": -1.0,
+          "refs": [
+            {
+              "name": "input_angle",
+              "source": "drive"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06
+    }
+  ],
+  "case_id": "functional-00003",
+  "collision": {
+    "excluded_pairs": [
+      [
+        "base",
+        "driver"
+      ],
+      [
+        "base",
+        "output_1"
+      ],
+      [
+        "base",
+        "output_2"
+      ],
+      [
+        "base",
+        "output_3"
+      ]
+    ],
+    "max_allowed_penetration": 0.01,
+    "required": true
+  },
+  "description": "Generate a parameterized serial belt to belt to belt mechanism. Preserve every intermediate and final input-output law when hidden drive values, stage ratios, and layout scale are changed.",
+  "drives": [
+    {
+      "default": 0.0,
+      "name": "input_angle",
+      "test_range": {
+        "lower": -45.0,
+        "upper": 45.0
+      },
+      "unit": "degree"
+    }
+  ],
+  "metadata": {
+    "generator": "serial-mechanism-grammar-v1",
+    "motion_domain_change": false,
+    "rotary_depth": 3,
+    "sign_reversals": 0,
+    "stage_depth": 3,
+    "stage_kinds": [
+      "belt",
+      "belt",
+      "belt"
+    ],
+    "track": "functional-synthesis"
+  },
+  "parameters": [
+    {
+      "default": 1.0,
+      "name": "layout_scale",
+      "test_range": {
+        "lower": 0.8,
+        "upper": 1.25
+      },
+      "unit": "ratio"
+    },
+    {
+      "default": 1.6,
+      "name": "ratio_1",
+      "test_range": {
+        "lower": 1.2,
+        "upper": 2.4
+      },
+      "unit": "ratio"
+    },
+    {
+      "default": 1.7,
+      "name": "ratio_2",
+      "test_range": {
+        "lower": 1.2,
+        "upper": 2.4
+      },
+      "unit": "ratio"
+    },
+    {
+      "default": 1.5,
+      "name": "ratio_3",
+      "test_range": {
+        "lower": 1.2,
+        "upper": 2.4
+      },
+      "unit": "ratio"
+    }
+  ],
+  "required_components": [
+    {
+      "component_id": "base",
+      "role": "grounded support"
+    },
+    {
+      "component_id": "driver",
+      "role": "rotary input"
+    },
+    {
+      "component_id": "output_1",
+      "role": "rotary transmission output"
+    },
+    {
+      "component_id": "output_2",
+      "role": "rotary transmission output"
+    },
+    {
+      "component_id": "output_3",
+      "role": "rotary transmission output"
+    }
+  ],
+  "required_constraint_kinds": [
+    "belt",
+    "revolute"
+  ]
+}
