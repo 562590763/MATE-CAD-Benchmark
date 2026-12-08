@@ -1,0 +1,159 @@
+{
+  "assertions": [
+    {
+      "assertion_id": "compiled_lift_profile",
+      "description": "",
+      "input_ref": {
+        "name": "cam_angle",
+        "source": "drive"
+      },
+      "knots": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          1.0
+        ],
+        [
+          180.0,
+          1.0
+        ],
+        [
+          300.0,
+          0.0
+        ],
+        [
+          360.0,
+          0.0
+        ]
+      ],
+      "output_ref": {
+        "name": "follower.origin_z",
+        "source": "observable"
+      },
+      "output_scale_ref": {
+        "name": "stroke",
+        "source": "parameter"
+      },
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "parametric_cam_axis",
+      "constant": 0.0,
+      "description": "",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "ref": {
+            "name": "cam.origin_x",
+            "source": "observable"
+          }
+        },
+        {
+          "coefficient": -20.0,
+          "ref": {
+            "name": "scale",
+            "source": "parameter"
+          }
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "parametric_follower_axis",
+      "constant": 0.0,
+      "description": "",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "ref": {
+            "name": "follower.origin_x",
+            "source": "observable"
+          }
+        },
+        {
+          "coefficient": -50.0,
+          "ref": {
+            "name": "scale",
+            "source": "parameter"
+          }
+        }
+      ],
+      "tolerance": 1e-06
+    }
+  ],
+  "case_id": "functional-00019",
+  "collision": {
+    "excluded_pairs": [
+      [
+        "base",
+        "cam"
+      ],
+      [
+        "base",
+        "follower"
+      ]
+    ],
+    "max_allowed_penetration": 0.01,
+    "required": true
+  },
+  "description": "Generate a cyclic cam-follower implementing the supplied normalized piecewise lift profile ((0.0, 0.0), (90.0, 1.0), (180.0, 1.0), (300.0, 0.0), (360.0, 0.0)). The lift must scale with hidden stroke and layout parameters throughout a full revolution.",
+  "drives": [
+    {
+      "default": 0.0,
+      "name": "cam_angle",
+      "test_range": {
+        "lower": 0.0,
+        "upper": 360.0
+      },
+      "unit": "degree"
+    }
+  ],
+  "metadata": {
+    "behavior": "piecewise",
+    "generator": "cam-profile-grammar-v1",
+    "knot_count": 5,
+    "topology": "nonlinear_profile",
+    "track": "functional-synthesis"
+  },
+  "parameters": [
+    {
+      "default": 1.0,
+      "name": "scale",
+      "test_range": {
+        "lower": 0.8,
+        "upper": 1.25
+      },
+      "unit": "ratio"
+    },
+    {
+      "default": 18.0,
+      "name": "stroke",
+      "test_range": {
+        "lower": 12.0,
+        "upper": 25.0
+      },
+      "unit": "mm"
+    }
+  ],
+  "required_components": [
+    {
+      "component_id": "base",
+      "role": "grounded cam support"
+    },
+    {
+      "component_id": "cam",
+      "role": "rotary input"
+    },
+    {
+      "component_id": "follower",
+      "role": "nonlinear translating output"
+    }
+  ],
+  "required_constraint_kinds": [
+    "revolute",
+    "prismatic"
+  ]
+}

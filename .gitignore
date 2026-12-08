@@ -1,0 +1,4 @@
+/.venv/
+/output/
+__pycache__/
+/data/*-assemblies/cases/

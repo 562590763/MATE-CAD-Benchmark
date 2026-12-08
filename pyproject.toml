@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mate-cad"
+version = "0.1.0"
+description = "Deterministic evaluation of code-generated CAD assemblies"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = { file = "LICENSE" }
+authors = [{ name = "MATE-CAD contributors" }]
+dependencies = [
+  "scipy>=1.11,<2",
+  "simplecadapi @ git+https://github.com/NiJingzhe/SimpleCADAPI.git@a126f1c28e434890e1df9a4f98815e414d7317c7",
+  "vtk>=9.3,<10",
+]
+
+[project.optional-dependencies]
+collision = [
+  "python-fcl>=0.7.0.11",
+]
+cadquery = [
+  "cadquery>=2.8,<3; python_version >= '3.11'",
+  "Pillow>=10,<13",
+]
+
+[project.scripts]
+mate-cad = "mate_cad.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mate_cad"]
+
+[tool.hatch.metadata]
+allow-direct-references = true

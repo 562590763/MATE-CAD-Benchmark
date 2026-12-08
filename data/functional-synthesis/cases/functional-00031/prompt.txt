@@ -1,0 +1,30 @@
+Generate a parameterized serial gear to belt to gear mechanism. Preserve every intermediate and final input-output law when hidden drive values, stage ratios, and layout scale are changed.
+
+Required components:
+- base: grounded support
+- driver: rotary input
+- output_1: rotary transmission output
+- output_2: rotary transmission output
+- output_3: rotary transmission output
+
+Required joint or relation types: belt, gear, revolute.
+
+Parameters:
+- layout_scale: default 1.0 ratio; must remain valid from 0.8 to 1.25.
+- ratio_1: default 1.6 ratio; must remain valid from 1.2 to 2.4.
+- ratio_2: default 1.7 ratio; must remain valid from 1.2 to 2.4.
+- ratio_3: default 1.5 ratio; must remain valid from 1.2 to 2.4.
+
+Driven inputs:
+- input_angle: default 0.0 degree; tested from -45.0 to 45.0.
+
+Behavior requirements:
+- driver centerline follows the declared layout scale (tolerance 1e-06).
+- adjacent component centerlines preserve scaled pitch layout (tolerance 1e-06).
+- compiled cumulative rotary transfer law (tolerance 1e-06).
+- adjacent component centerlines preserve scaled pitch layout (tolerance 1e-06).
+- compiled cumulative rotary transfer law (tolerance 1e-06).
+- adjacent component centerlines preserve scaled pitch layout (tolerance 1e-06).
+- compiled cumulative rotary transfer law (tolerance 1e-06).
+
+Collision requirement: unintended penetration must not exceed 0.01 in the contract's normalized units.

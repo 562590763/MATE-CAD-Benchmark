@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00002",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "easy",
+  "files": {
+    "contract": {
+      "bytes": 6621,
+      "path": "contract.json",
+      "sha256": "8180f2a5be6d498462f3c05be57512a57f05ce8d2c34af44f9ec9d0fb8efc4cc"
+    },
+    "prompt": {
+      "bytes": 1157,
+      "path": "prompt.txt",
+      "sha256": "09558830e06f29b487e74a8abff7b1450d4180e56732cfca05293ac9e1285b7a"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_belt_belt"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

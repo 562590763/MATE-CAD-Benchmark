@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00030",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "hard",
+  "files": {
+    "contract": {
+      "bytes": 12269,
+      "path": "contract.json",
+      "sha256": "7ac181a1a8fca90beb4736411b891b911d2e957758a1f5ab79f1cb095c8fd5c5"
+    },
+    "prompt": {
+      "bytes": 1697,
+      "path": "prompt.txt",
+      "sha256": "77ae6c4f685a2f825ccab8e04948bf81d4f00307fb0707d2f91c99284fbf804c"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_gear_belt_belt_rack_pinion"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

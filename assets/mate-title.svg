@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="-2 -10 2721 296" fill-rule="evenodd">
+  <title>MATE-CAD: Mechanical Assembly Testing and Evaluation for CAD Generation</title>
+  <style>
+    .ink { fill: #151c34; }
+    .mid { fill: #575ede; }
+    .shade { fill: #253694; }
+    .face { fill: #4552d8; }
+    .shine { fill: #0b9d9a; }
+    @media (prefers-color-scheme: dark) {
+      .ink { fill: #f4f5ff; }
+      .mid { fill: #9485fa; }
+      .shade { fill: #6357ba; }
+      .face { fill: #c0b2ff; }
+      .shine { fill: #7be9d6; }
+    }
+  </style>
+  <defs>
+    <path id="i" d="M0 30H16V100H0Z M0 3H16V19H0Z"/>
+    <path id="l" d="M0 3H16V100H0Z"/>
+    <path id="o" d="M0 62Q0 28 34 28T68 62V68Q68 102 34 102T0 68Z M16 68Q16 88 34 88T52 68V62Q52 42 34 42T16 62Z"/>
+    <path id="c" d="M0 62Q0 28 34 28Q63 28 65 54H49Q48 42 34 42Q16 42 16 62V68Q16 88 34 88Q48 88 49 76H65Q63 102 34 102Q0 102 0 68Z"/>
+    <path id="e" d="M0 62Q0 28 34 28Q66 28 66 62V70H16Q16 89 34 89Q47 89 50 79H66Q61 102 34 102Q0 102 0 69Z M16 58H50Q50 41 34 41Q17 41 16 58Z"/>
+    <path id="n" d="M0 30H15V40Q22 28 38 28Q63 28 63 56V100H47V59Q47 42 32 42Q16 42 16 61V100H0Z"/>
+    <path id="h" d="M0 3H16V40Q22 28 38 28Q63 28 63 56V100H47V59Q47 42 32 42Q16 42 16 61V100H0Z"/>
+    <path id="u" d="M63 100H48V90Q41 102 25 102Q0 102 0 74V30H16V71Q16 88 31 88Q47 88 47 69V30H63V100Z"/>
+    <path id="m" d="M0 30H15V40Q21 28 36 28Q51 28 57 41Q64 28 80 28Q104 28 104 56V100H88V58Q88 42 74 42Q60 42 60 60V100H44V58Q44 42 30 42Q16 42 16 60V100H0Z"/>
+    <path id="r" d="M0 30H15V43Q21 29 37 29H41V45H36Q16 45 16 66V100H0Z"/>
+    <path id="f" d="M10 100V43H0V30H10V25Q10 3 32 3H43V16H35Q26 16 26 25V30H43V43H26V100Z"/>
+    <path id="t" d="M12 13H28V30H45V43H28V78Q28 86 36 86H45V100H31Q12 100 12 81V43H0V30H12Z"/>
+    <path id="a" d="M2 50Q5 28 33 28Q62 28 62 55V100H47V91Q40 102 23 102Q0 102 0 81Q0 61 24 59L46 57V54Q46 41 32 41Q19 41 18 50Z M46 68L28 70Q16 71 16 80Q16 89 28 89Q46 89 46 72Z"/>
+    <path id="b" d="M0 3H16V39Q22 28 38 28Q66 28 66 62V68Q66 102 38 102Q22 102 15 90V100H0Z M16 68Q16 88 33 88T50 68V62Q50 42 33 42T16 62Z"/>
+    <path id="d" d="M66 3H50V39Q44 28 28 28Q0 28 0 62V68Q0 102 28 102Q44 102 51 90V100H66V3ZM50 68Q50 88 33 88Q16 88 16 68V62Q16 42 33 42Q50 42 50 62V68Z"/>
+    <path id="g" d="M66 30V96Q66 127 32 127Q5 127 2 106H18Q21 114 33 114Q50 114 50 97V87Q44 98 28 98Q0 98 0 65V61Q0 28 28 28Q44 28 51 40V30Z M50 61Q50 42 33 42T16 61V65Q16 84 33 84T50 65Z"/>
+    <path id="v" d="M0 30H17L35 84L53 30H69L44 100H25Z"/>
+    <path id="y" d="M0 30H17L35 81L52 30H69L41 108Q35 126 17 126H7V112H15Q24 112 27 100Z"/>
+    <path id="s" d="M1 49Q1 28 29 28Q55 28 58 49H42Q41 40 29 40Q17 40 17 48Q17 55 30 57L37 58Q59 62 59 79Q59 102 29 102Q2 102 0 79H16Q17 89 30 89Q43 89 43 81Q43 74 30 72L23 71Q1 67 1 49Z"/>
+    <path id="G" d="M0 53Q0 7 41 7Q77 7 80 38H63Q60 22 41 22Q17 22 17 52V57Q17 87 41 87Q65 87 65 63H40V49H81V60Q81 102 41 102Q0 102 0 57Z"/>
+    <path id="C" d="M0 53Q0 7 41 7Q78 7 80 41H63Q61 22 41 22Q17 22 17 52V57Q17 87 41 87Q61 87 63 68H80Q78 102 41 102Q0 102 0 57Z"/>
+    <path id="D" d="M0 9H36Q78 9 78 51V58Q78 100 36 100H0Z M17 85H35Q61 85 61 58V51Q61 24 35 24H17Z"/>
+    <path id="A.plain" d="M0 100L32 9H55L87 100H69L62 79H25L18 100Z M29 65H58L43.5 23Z"/>
+    <path id="colon" d="M0 31H16V48H0Z M0 83H16V100H0Z"/>
+    <path id="hyphen" d="M0 48H43V63H0Z"/>
+    <g id="M">
+      <path class="mid" d="M0 6L26 29V100H0Z M92 29L118 6V100H92Z"/>
+      <path class="shade" d="M0 6L26 29V59Z M92 29L118 6L92 59Z"/>
+      <path class="shine" d="M0 6L12 -6H33L70 83H48L26 31Z"/>
+      <path class="face" d="M48 83L85 -6H106L118 6L92 31L70 83Z"/>
+    </g>
+    <g id="A">
+      <path class="shade" d="M25 60H87L96 82H18Z"/>
+      <path class="shine" d="M0 100L42 -6H71L27 100Z"/>
+      <path class="face" d="M42 -6H71L113 100H85Z"/>
+    </g>
+    <g id="T">
+      <path class="mid" d="M35 17H62V100H35Z"/>
+      <path class="shade" d="M35 17H62L35 43Z"/>
+      <path class="face" d="M0 -6H97V5L84 18H12L0 6Z"/>
+      <path class="shine" d="M0 -6H59L35 18H12L0 6Z"/>
+    </g>
+    <g id="E">
+      <path class="mid" d="M0 6L12 -6H26V100H0Z"/>
+      <path class="shade" d="M0 6L26 18V32Z M0 100L26 54V76Z"/>
+      <path class="face" d="M0 6L12 -6H83V5L70 18H26Z M0 100L26 76H83V100Z M13 36H75V58H26Z"/>
+      <path class="shine" d="M0 6L12 -6H50L26 18Z M0 100L26 76H50L26 100Z"/>
+    </g>
+  </defs>
+  <g class="ink" transform="translate(0 0)">
+    <use xlink:href="#M" x="0"/>
+    <use xlink:href="#A" x="129"/>
+    <use xlink:href="#T" x="229"/>
+    <use xlink:href="#E" x="337"/>
+    <use xlink:href="#hyphen" x="431"/>
+    <use xlink:href="#C" x="485"/>
+    <use xlink:href="#A.plain" x="576"/>
+    <use xlink:href="#D" x="674"/>
+    <use xlink:href="#colon" x="763"/>
+    <use xlink:href="#M" x="831"/>
+    <use xlink:href="#e" x="960"/>
+    <use xlink:href="#c" x="1037"/>
+    <use xlink:href="#h" x="1112"/>
+    <use xlink:href="#a" x="1186"/>
+    <use xlink:href="#n" x="1259"/>
+    <use xlink:href="#i" x="1333"/>
+    <use xlink:href="#c" x="1360"/>
+    <use xlink:href="#a" x="1436"/>
+    <use xlink:href="#l" x="1509"/>
+    <use xlink:href="#A" x="1577"/>
+    <use xlink:href="#s" x="1698"/>
+    <use xlink:href="#s" x="1768"/>
+    <use xlink:href="#e" x="1838"/>
+    <use xlink:href="#m" x="1915"/>
+    <use xlink:href="#b" x="2030"/>
+    <use xlink:href="#l" x="2107"/>
+    <use xlink:href="#y" x="2134"/>
+    <use xlink:href="#T" x="2255"/>
+    <use xlink:href="#e" x="2350"/>
+    <use xlink:href="#s" x="2427"/>
+    <use xlink:href="#t" x="2494"/>
+    <use xlink:href="#i" x="2549"/>
+    <use xlink:href="#n" x="2577"/>
+    <use xlink:href="#g" x="2651"/>
+  </g>
+  <g class="ink" transform="translate(276 157)">
+    <use xlink:href="#a" x="0"/>
+    <use xlink:href="#n" x="73"/>
+    <use xlink:href="#d" x="147"/>
+    <use xlink:href="#E" x="265"/>
+    <use xlink:href="#v" x="354"/>
+    <use xlink:href="#a" x="432"/>
+    <use xlink:href="#l" x="505"/>
+    <use xlink:href="#u" x="532"/>
+    <use xlink:href="#a" x="606"/>
+    <use xlink:href="#t" x="679"/>
+    <use xlink:href="#i" x="734"/>
+    <use xlink:href="#o" x="761"/>
+    <use xlink:href="#n" x="840"/>
+    <use xlink:href="#f" x="955"/>
+    <use xlink:href="#o" x="1007"/>
+    <use xlink:href="#r" x="1086"/>
+    <use xlink:href="#C" x="1179"/>
+    <use xlink:href="#A.plain" x="1270"/>
+    <use xlink:href="#D" x="1368"/>
+    <use xlink:href="#G" x="1498"/>
+    <use xlink:href="#e" x="1590"/>
+    <use xlink:href="#n" x="1667"/>
+    <use xlink:href="#e" x="1741"/>
+    <use xlink:href="#r" x="1818"/>
+    <use xlink:href="#a" x="1868"/>
+    <use xlink:href="#t" x="1941"/>
+    <use xlink:href="#i" x="1996"/>
+    <use xlink:href="#o" x="2023"/>
+    <use xlink:href="#n" x="2102"/>
+  </g>
+</svg>

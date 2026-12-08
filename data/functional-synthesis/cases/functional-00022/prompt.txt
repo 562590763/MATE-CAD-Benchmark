@@ -1,0 +1,31 @@
+Generate a 4-input compound translation stage. Each output must accumulate all upstream commands and preserve parameterized stage spacing under independent and joint hidden drive sweeps.
+
+Required components:
+- base: grounded support
+- stage_1: independently driven cumulative stage
+- stage_2: independently driven cumulative stage
+- stage_3: independently driven cumulative stage
+- stage_4: independently driven cumulative stage
+
+Required joint or relation types: prismatic.
+
+Parameters:
+- spacing_scale: default 1.0 ratio; must remain valid from 0.8 to 1.3.
+
+Driven inputs:
+- input_1: default 0.0 mm; tested from -8.0 to 8.0.
+- input_2: default 0.0 mm; tested from -8.0 to 8.0.
+- input_3: default 0.0 mm; tested from -8.0 to 8.0.
+- input_4: default 0.0 mm; tested from -8.0 to 8.0.
+
+Behavior requirements:
+- stage position accumulates every upstream drive (tolerance 1e-06).
+- lateral stage layout follows the exposed scale (tolerance 1e-06).
+- stage position accumulates every upstream drive (tolerance 1e-06).
+- lateral stage layout follows the exposed scale (tolerance 1e-06).
+- stage position accumulates every upstream drive (tolerance 1e-06).
+- lateral stage layout follows the exposed scale (tolerance 1e-06).
+- stage position accumulates every upstream drive (tolerance 1e-06).
+- lateral stage layout follows the exposed scale (tolerance 1e-06).
+
+Collision requirement: unintended penetration must not exceed 0.01 in the contract's normalized units.

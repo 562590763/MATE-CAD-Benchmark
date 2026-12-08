@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00016",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "easy",
+  "files": {
+    "contract": {
+      "bytes": 3237,
+      "path": "contract.json",
+      "sha256": "f68acec39398e8f8266a9971ab95cb06cb55d5218e6425f8015538c44e19bd44"
+    },
+    "prompt": {
+      "bytes": 843,
+      "path": "prompt.txt",
+      "sha256": "d1bc2db9cbfd9e6829ccf9219f30c6a55869fbed1ae7cebfb92f45bd38cf05bf"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_cam_double_lobe"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

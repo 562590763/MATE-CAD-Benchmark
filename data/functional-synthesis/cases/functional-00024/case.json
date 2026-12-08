@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00024",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "medium",
+  "files": {
+    "contract": {
+      "bytes": 11586,
+      "path": "contract.json",
+      "sha256": "f7cc01d62e1ca58fa812c385369c5c9e111a3acf280ed8a2b72fa6dafe268cfc"
+    },
+    "prompt": {
+      "bytes": 1090,
+      "path": "prompt.txt",
+      "sha256": "d5c015122fe0f03d59f4ba93727087cdc8103d91db15d5545487f38fd638be24"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_four_bar_long_coupler"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}
