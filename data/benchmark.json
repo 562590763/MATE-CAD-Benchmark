@@ -1,0 +1,90 @@
+{
+  "core_task_count": 4,
+  "core_tasks": [
+    {
+      "dataset_id": "complete-assemblies",
+      "input_modalities": [
+        "text"
+      ],
+      "role": "core-generation",
+      "task_id": "text-to-assembly"
+    },
+    {
+      "dataset_id": "complete-assemblies",
+      "input_modalities": [
+        "image"
+      ],
+      "role": "core-generation",
+      "task_id": "image-to-assembly"
+    },
+    {
+      "dataset_id": "pairwise-assemblies",
+      "input_modalities": [
+        "text"
+      ],
+      "role": "core-generation",
+      "task_id": "pairwise-text-to-assembly"
+    },
+    {
+      "dataset_id": "functional-synthesis",
+      "input_modalities": [
+        "engineering-function-contract"
+      ],
+      "role": "core-generation",
+      "task_id": "functional-synthesis"
+    }
+  ],
+  "dataset_count": 3,
+  "datasets": [
+    {
+      "case_count": 411,
+      "dataset_id": "complete-assemblies",
+      "manifest": "complete-assemblies/dataset.json",
+      "manifest_sha256": "7b76e5d4c2806f8300235387f566bd841cb5e0af1de7920ae563aa3192aef4ec",
+      "task_ids": [
+        "text-to-assembly",
+        "image-to-assembly",
+        "given-step-to-assembly"
+      ]
+    },
+    {
+      "case_count": 2668,
+      "dataset_id": "pairwise-assemblies",
+      "manifest": "pairwise-assemblies/dataset.json",
+      "manifest_sha256": "bf9708816d8d6ee3b06ae3d34bed40835aba5273ead5af69e14d7ae0b8d6bac0",
+      "task_ids": [
+        "pairwise-text-to-assembly",
+        "given-step-pairwise-assembly"
+      ]
+    },
+    {
+      "case_count": 57,
+      "dataset_id": "functional-synthesis",
+      "manifest": "functional-synthesis/dataset.json",
+      "manifest_sha256": "ab52193a805e199e6d3da4e2dd11b3ddd4cccdc8512c712de17446e8c2707277",
+      "task_ids": [
+        "functional-synthesis"
+      ]
+    }
+  ],
+  "optional_task_count": 2,
+  "optional_tasks": [
+    {
+      "dataset_id": "complete-assemblies",
+      "input_modalities": [
+        "step"
+      ],
+      "role": "given-step-diagnostic",
+      "task_id": "given-step-to-assembly"
+    },
+    {
+      "dataset_id": "pairwise-assemblies",
+      "input_modalities": [
+        "step"
+      ],
+      "role": "given-step-diagnostic",
+      "task_id": "given-step-pairwise-assembly"
+    }
+  ],
+  "schema": "mate-cad-data-release-1.0"
+}

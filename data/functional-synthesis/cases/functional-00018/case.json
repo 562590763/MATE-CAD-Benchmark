@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00018",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "easy",
+  "files": {
+    "contract": {
+      "bytes": 3171,
+      "path": "contract.json",
+      "sha256": "2369eef346ef31e497713d6f0d749acca8affd45fde9c4adf9372a69275fa613"
+    },
+    "prompt": {
+      "bytes": 829,
+      "path": "prompt.txt",
+      "sha256": "7072a4c55dadc4da4842864ed73c15cbe7c4ea1b447343f50124a3505dde2888"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_cam_stepped_rise"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00015",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "easy",
+  "files": {
+    "contract": {
+      "bytes": 3105,
+      "path": "contract.json",
+      "sha256": "bc0415ed750435c5353018728e1bc2613b47638075523dd5c6fb536ea63a8af7"
+    },
+    "prompt": {
+      "bytes": 815,
+      "path": "prompt.txt",
+      "sha256": "6fc929b28fcd0fcc01274f9f1570206d646c07659442a2c6f54f70058af44f9f"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_cam_asymmetric_triangle"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

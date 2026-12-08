@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00020",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "easy",
+  "files": {
+    "contract": {
+      "bytes": 3683,
+      "path": "contract.json",
+      "sha256": "06e76d6155fd0f85395a58fb0815436f519b746e9ae85b386c26d008c8d1d79d"
+    },
+    "prompt": {
+      "bytes": 984,
+      "path": "prompt.txt",
+      "sha256": "c43f716cf36053e5cc121e30127862b63e0bdc6509a35f69e7e847e2792dfe2b"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_compound_slider_2_input"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

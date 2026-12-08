@@ -1,0 +1,499 @@
+{
+  "assertions": [
+    {
+      "assertion_id": "commanded_crank_angle",
+      "constant": 0.0,
+      "description": "",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "ref": {
+            "name": "crank.rotation_z_degrees",
+            "source": "observable"
+          }
+        },
+        {
+          "coefficient": -1.0,
+          "ref": {
+            "name": "input_angle",
+            "source": "drive"
+          }
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "loop_closure_x",
+      "constant": 0.0,
+      "description": "",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "ref": {
+            "name": "coupler.connector.end.origin_x",
+            "source": "observable"
+          }
+        },
+        {
+          "coefficient": -1.0,
+          "ref": {
+            "name": "rocker.connector.end.origin_x",
+            "source": "observable"
+          }
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "loop_closure_y",
+      "constant": 0.0,
+      "description": "",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "ref": {
+            "name": "coupler.connector.end.origin_y",
+            "source": "observable"
+          }
+        },
+        {
+          "coefficient": -1.0,
+          "ref": {
+            "name": "rocker.connector.end.origin_y",
+            "source": "observable"
+          }
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "parametric_ground_span",
+      "constant": 0.0,
+      "description": "",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "ref": {
+            "name": "base.connector.pivot_d.origin_x",
+            "source": "observable"
+          }
+        },
+        {
+          "coefficient": -46.0,
+          "ref": {
+            "name": "scale",
+            "source": "parameter"
+          }
+        }
+      ],
+      "tolerance": 1e-06
+    },
+    {
+      "assertion_id": "crank_length",
+      "constant": 0.0,
+      "description": "world-space connector distance preserves the parametric link length",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "crank.connector.start.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "crank.connector.start.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -2.0,
+          "refs": [
+            {
+              "name": "crank.connector.start.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "crank.connector.end.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "crank.connector.end.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "crank.connector.end.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "crank.connector.start.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "crank.connector.start.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -2.0,
+          "refs": [
+            {
+              "name": "crank.connector.start.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "crank.connector.end.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "crank.connector.end.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "crank.connector.end.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -196.0,
+          "refs": [
+            {
+              "name": "scale",
+              "source": "parameter"
+            },
+            {
+              "name": "scale",
+              "source": "parameter"
+            },
+            {
+              "name": "crank_ratio",
+              "source": "parameter"
+            },
+            {
+              "name": "crank_ratio",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-05
+    },
+    {
+      "assertion_id": "coupler_length",
+      "constant": 0.0,
+      "description": "world-space connector distance preserves the parametric link length",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "coupler.connector.start.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "coupler.connector.start.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -2.0,
+          "refs": [
+            {
+              "name": "coupler.connector.start.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "coupler.connector.end.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "coupler.connector.end.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "coupler.connector.end.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "coupler.connector.start.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "coupler.connector.start.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -2.0,
+          "refs": [
+            {
+              "name": "coupler.connector.start.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "coupler.connector.end.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "coupler.connector.end.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "coupler.connector.end.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -1600.0,
+          "refs": [
+            {
+              "name": "scale",
+              "source": "parameter"
+            },
+            {
+              "name": "scale",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-05
+    },
+    {
+      "assertion_id": "rocker_length",
+      "constant": 0.0,
+      "description": "world-space connector distance preserves the parametric link length",
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "rocker.connector.start.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "rocker.connector.start.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -2.0,
+          "refs": [
+            {
+              "name": "rocker.connector.start.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "rocker.connector.end.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "rocker.connector.end.origin_x",
+              "source": "observable"
+            },
+            {
+              "name": "rocker.connector.end.origin_x",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "rocker.connector.start.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "rocker.connector.start.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -2.0,
+          "refs": [
+            {
+              "name": "rocker.connector.start.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "rocker.connector.end.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "rocker.connector.end.origin_y",
+              "source": "observable"
+            },
+            {
+              "name": "rocker.connector.end.origin_y",
+              "source": "observable"
+            }
+          ]
+        },
+        {
+          "coefficient": -1156.0,
+          "refs": [
+            {
+              "name": "scale",
+              "source": "parameter"
+            },
+            {
+              "name": "scale",
+              "source": "parameter"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-05
+    },
+    {
+      "assertion_id": "upper_assembly_branch",
+      "constant": 0.0,
+      "description": "",
+      "lower_bound": 0.0,
+      "terms": [
+        {
+          "coefficient": 1.0,
+          "refs": [
+            {
+              "name": "coupler.connector.end.origin_y",
+              "source": "observable"
+            }
+          ]
+        }
+      ],
+      "tolerance": 1e-06,
+      "upper_bound": null
+    }
+  ],
+  "case_id": "functional-00024",
+  "collision": {
+    "excluded_pairs": [
+      [
+        "base",
+        "crank"
+      ],
+      [
+        "coupler",
+        "crank"
+      ],
+      [
+        "coupler",
+        "rocker"
+      ],
+      [
+        "base",
+        "rocker"
+      ]
+    ],
+    "max_allowed_penetration": 0.01,
+    "required": true
+  },
+  "description": "Generate an upper-branch closed-loop four-bar with parameterized scale and crank ratio. Preserve all link lengths, the commanded crank angle, and both coordinates of loop closure over hidden interventions.",
+  "drives": [
+    {
+      "default": 0.0,
+      "name": "input_angle",
+      "test_range": {
+        "lower": 0.0,
+        "upper": 100.0
+      },
+      "unit": "degree"
+    }
+  ],
+  "metadata": {
+    "assembly_branch": "upper",
+    "generator": "four-bar-grammar-v1",
+    "loop_edges": 4,
+    "topology": "closed_loop",
+    "track": "functional-synthesis"
+  },
+  "parameters": [
+    {
+      "default": 1.0,
+      "name": "scale",
+      "test_range": {
+        "lower": 0.8,
+        "upper": 1.25
+      },
+      "unit": "ratio"
+    },
+    {
+      "default": 1.0,
+      "name": "crank_ratio",
+      "test_range": {
+        "lower": 0.85,
+        "upper": 1.15
+      },
+      "unit": "ratio"
+    }
+  ],
+  "required_components": [
+    {
+      "component_id": "base",
+      "role": "ground link"
+    },
+    {
+      "component_id": "crank",
+      "role": "input link"
+    },
+    {
+      "component_id": "coupler",
+      "role": "floating link"
+    },
+    {
+      "component_id": "rocker",
+      "role": "output link"
+    }
+  ],
+  "required_constraint_kinds": [
+    "revolute"
+  ]
+}
