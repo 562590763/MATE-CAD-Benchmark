@@ -1,0 +1,34 @@
+{
+  "case_id": "functional-00047",
+  "dataset_id": "functional-synthesis",
+  "difficulty": "medium",
+  "files": {
+    "contract": {
+      "bytes": 7053,
+      "path": "contract.json",
+      "sha256": "871fd986853948709a76cf7141b7db77a955f34fdf282988264a5c74541007a0"
+    },
+    "prompt": {
+      "bytes": 1293,
+      "path": "prompt.txt",
+      "sha256": "dac4a478f13dbb0da4143467c9c34d45961fe1659b007137a86dc61baaa12b14"
+    }
+  },
+  "inputs": {
+    "functional-synthesis": [
+      "prompt.txt",
+      "contract.json"
+    ]
+  },
+  "provenance": {
+    "source_case_id": "compiled_split_2_rack_pinion_rack_pinion"
+  },
+  "references": {},
+  "schema": "mate-cad-case-1.0",
+  "scoring_profiles": [
+    "functional-synthesis"
+  ],
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "case_count": 57,
+  "cases": [
+    {
+      "case_id": "functional-00001",
+      "case_json_sha256": "09153f28882136be23788cc8a8225daceb11d8bbdef7de4cb0aebc0e5aa13fc7",
+      "difficulty": "easy",
+      "path": "cases/functional-00001"
+    },
+    {
+      "case_id": "functional-00002",
+      "case_json_sha256": "ba5049a469de483250c2442818691e930a74f74579e586cf8e06a20b048703c8",
+      "difficulty": "easy",
+      "path": "cases/functional-00002"
+    },
+    {
+      "case_id": "functional-00003",
+      "case_json_sha256": "71c576db3e63fe12805574131e0c8bd772ee5ffa2d68420e37b90449eaaa90ab",
+      "difficulty": "easy",
+      "path": "cases/functional-00003"
+    },
+    {
+      "case_id": "functional-00004",
+      "case_json_sha256": "b54f186f95f1f311fffac4d1d3a70fdeaa315ed62fc0a5a770b7f3a864ac061a",
+      "difficulty": "hard",
+      "path": "cases/functional-00004"
+    },
+    {
+      "case_id": "functional-00005",
+      "case_json_sha256": "26b8775489c503ce6f99293f8e32f577024d7512a148e87a764a2b64c951a012",
+      "difficulty": "medium",
+      "path": "cases/functional-00005"
+    },
+    {
+      "case_id": "functional-00006",
+      "case_json_sha256": "3b1ea56a99ec111955d718c860b1bfbcb2621621ac8d5667b7f5cd6ddb0ee968",
+      "difficulty": "hard",
+      "path": "cases/functional-00006"
+    },
+    {
+      "case_id": "functional-00007",
+      "case_json_sha256": "73ac1f986c47bb1a18b6dd4db4b64289d64f527e33b46d20d1758bbcb8bb5550",
+      "difficulty": "medium",
+      "path": "cases/functional-00007"
+    },
+    {
+      "case_id": "functional-00008",
+      "case_json_sha256": "3db0b4ab7de08a9baacdb293757687a282e110b3ced4518d98ffe656f1f070fb",
+      "difficulty": "easy",
+      "path": "cases/functional-00008"
+    },
+    {
+      "case_id": "functional-00009",
+      "case_json_sha256": "fb8b6295ccd2d36532ad3d5b8209fa7fd77df9f991830639712db45d827cd388",
+      "difficulty": "medium",
+      "path": "cases/functional-00009"
+    },
+    {
+      "case_id": "functional-00010",
+      "case_json_sha256": "8c467ec54bccd38542b5b3265a945b707c037b07a4396ca0daaa159b0831bedf",
+      "difficulty": "hard",
+      "path": "cases/functional-00010"
+    },
+    {
+      "case_id": "functional-00011",
+      "case_json_sha256": "05033b2621f0fb663d2c61c6227b9e77325da8e3a8b7ef010a479986111d4275",
+      "difficulty": "medium",
+      "path": "cases/functional-00011"
+    },
+    {
+      "case_id": "functional-00012",
+      "case_json_sha256": "59886c93c71567d957d2fa150710bf3d14589175bae441268e15f8620088b2ee",
+      "difficulty": "hard",
+      "path": "cases/functional-00012"
+    },
+    {
+      "case_id": "functional-00013",
+      "case_json_sha256": "323fc42b6263c95c6651bb71bbe10e87d17f6c066df79a8e0fee1bbe9c2ae783",
+      "difficulty": "medium",
+      "path": "cases/functional-00013"
+    },
+    {
+      "case_id": "functional-00014",
+      "case_json_sha256": "a59d3b2b3481e8efcb80ef70ea0127b2c6b5f08dc87fcd791fb5ba238964b198",
+      "difficulty": "easy",
+      "path": "cases/functional-00014"
+    },
+    {
+      "case_id": "functional-00015",
+      "case_json_sha256": "a415866900c21a9c54ba33a2a455a7ff37a5c55b0a9405825f4282cfc214459f",
+      "difficulty": "easy",
+      "path": "cases/functional-00015"
+    },
+    {
+      "case_id": "functional-00016",
+      "case_json_sha256": "0d5289663e10a05c6f0c704dce082c1f1f69f80b9a1dff6ad313502b10db2490",
+      "difficulty": "easy",
+      "path": "cases/functional-00016"
+    },
+    {
+      "case_id": "functional-00017",
+      "case_json_sha256": "6af86186da14c19045d3701def0a695eff45b00ec40e562ab04f6e9dabb39d7d",
+      "difficulty": "easy",
+      "path": "cases/functional-00017"
+    },
+    {
+      "case_id": "functional-00018",
+      "case_json_sha256": "2f9d121fed8c6b408008bde3bbd63e97ee7ffd0776aa3c5e9ed7ab0c14c24952",
+      "difficulty": "easy",
+      "path": "cases/functional-00018"
+    },
+    {
+      "case_id": "functional-00019",
+      "case_json_sha256": "1735fb3ea5a013fdcbdf56e012dafbafe898ca178553eea6b0c84431abbf6c60",
+      "difficulty": "easy",
+      "path": "cases/functional-00019"
+    },
+    {
+      "case_id": "functional-00020",
+      "case_json_sha256": "a6745f8ae270e81d52d9c5d9cd8d64e150f3b94076e21c66518d23e1522f7d1b",
+      "difficulty": "easy",
+      "path": "cases/functional-00020"
+    },
+    {
+      "case_id": "functional-00021",
+      "case_json_sha256": "8be11e35b7436130fddaf425b800eb98f48446156a9a84e0ee1434383a97d585",
+      "difficulty": "easy",
+      "path": "cases/functional-00021"
+    },
+    {
+      "case_id": "functional-00022",
+      "case_json_sha256": "cbfb8df252faf2165992f592056dcce516fa6f4cef3df3fefab127b6cba38c88",
+      "difficulty": "medium",
+      "path": "cases/functional-00022"
+    },
+    {
+      "case_id": "functional-00023",
+      "case_json_sha256": "404d7ee7f6fec3627caeadecf9ea724c1dd8ae5e623decc2fa0a69122df4cda0",
+      "difficulty": "medium",
+      "path": "cases/functional-00023"
+    },
+    {
+      "case_id": "functional-00024",
+      "case_json_sha256": "8ee10f31270e2e9833c82ed1761ea742bb4df3c3b5f4d4e2c4051fc351306ac3",
+      "difficulty": "medium",
+      "path": "cases/functional-00024"
+    },
+    {
+      "case_id": "functional-00025",
+      "case_json_sha256": "16d8a852299e4f01ba1be1a29cce60bf10df35a8ef2da26ca43a967cf12f7519",
+      "difficulty": "medium",
+      "path": "cases/functional-00025"
+    },
+    {
+      "case_id": "functional-00026",
+      "case_json_sha256": "0245db00451c8427ed56493fc189725cf7b51abd98849e5a2951be91f1ce5e28",
+      "difficulty": "medium",
+      "path": "cases/functional-00026"
+    },
+    {
+      "case_id": "functional-00027",
+      "case_json_sha256": "1c379807d137eed78614308bad3e248595b9c95030566b9ce276e88cda51743c",
+      "difficulty": "easy",
+      "path": "cases/functional-00027"
+    },
+    {
+      "case_id": "functional-00028",
+      "case_json_sha256": "3b587bf0d04a05a24bc5b1ec8a70049b807bd9e6b79a8b526709835edf6e2bd3",
+      "difficulty": "easy",
+      "path": "cases/functional-00028"
+    },
+    {
+      "case_id": "functional-00029",
+      "case_json_sha256": "179d94732afeaba25432ac1d6e6e0abb549708feacabc42b616d3b94740a6d5b",
+      "difficulty": "medium",
+      "path": "cases/functional-00029"
+    },
+    {
+      "case_id": "functional-00030",
+      "case_json_sha256": "4236ba4c63f375c2de0ce5fac2e5079b960cf56768e27cf9b24b20027e82c116",
+      "difficulty": "hard",
+      "path": "cases/functional-00030"
+    },
+    {
+      "case_id": "functional-00031",
+      "case_json_sha256": "cf7d965bc6106e3eb857fd9966af35c388ef77cf17e1442a1cf202ab127dbaaa",
+      "difficulty": "medium",
+      "path": "cases/functional-00031"
+    },
+    {
+      "case_id": "functional-00032",
+      "case_json_sha256": "29e4b64729b4b9f18809c32a68c0d937803fa3f4544ad89bc6eab15518ecc496",
+      "difficulty": "hard",
+      "path": "cases/functional-00032"
+    },
+    {
+      "case_id": "functional-00033",
+      "case_json_sha256": "2b5ff2c8b47e75ff08e5782a2638d3b4cab0b8548c9018e9b493e5e40826149e",
+      "difficulty": "medium",
+      "path": "cases/functional-00033"
+    },
+    {
+      "case_id": "functional-00034",
+      "case_json_sha256": "8c8ef0b96d7a95e631b3864fb47228c1a4eaf5f7565af9352a37ae097f3e3052",
+      "difficulty": "easy",
+      "path": "cases/functional-00034"
+    },
+    {
+      "case_id": "functional-00035",
+      "case_json_sha256": "51f208e4b3a1c7750e4d1a0488651a9fce96188de6576dcab9316b5d0f5c289d",
+      "difficulty": "medium",
+      "path": "cases/functional-00035"
+    },
+    {
+      "case_id": "functional-00036",
+      "case_json_sha256": "2ee9f6b05868d3c235fef541959ad6e4000da380b8cb7430b8a9c659738b140c",
+      "difficulty": "hard",
+      "path": "cases/functional-00036"
+    },
+    {
+      "case_id": "functional-00037",
+      "case_json_sha256": "8df9daf382937a68b39d6719b996ca8eb7e650298453daf921a36b331a3d36bf",
+      "difficulty": "easy",
+      "path": "cases/functional-00037"
+    },
+    {
+      "case_id": "functional-00038",
+      "case_json_sha256": "d77e8037691ad4ccd7c2dc905abcca71d78e0894b12697594e298893e390e5b6",
+      "difficulty": "hard",
+      "path": "cases/functional-00038"
+    },
+    {
+      "case_id": "functional-00039",
+      "case_json_sha256": "bf00232cbc7df2257223f9f455c4fccb52de2b991b39a0c7694b296c31688961",
+      "difficulty": "medium",
+      "path": "cases/functional-00039"
+    },
+    {
+      "case_id": "functional-00040",
+      "case_json_sha256": "7df4d8be29ef81317490d33d6ecbfaf9639b9fab86ffc7607848d54d2787669c",
+      "difficulty": "easy",
+      "path": "cases/functional-00040"
+    },
+    {
+      "case_id": "functional-00041",
+      "case_json_sha256": "8028636a23f447619bd145e00fcbb456fb5906b1f587a3cc89c6b31094ca252b",
+      "difficulty": "easy",
+      "path": "cases/functional-00041"
+    },
+    {
+      "case_id": "functional-00042",
+      "case_json_sha256": "238229f903009d71e12a358cb09686b600586554a2dcb0e9b04aa66c5972c73c",
+      "difficulty": "easy",
+      "path": "cases/functional-00042"
+    },
+    {
+      "case_id": "functional-00043",
+      "case_json_sha256": "528bc49272ccdd55f2f5ba8c73a1a66fa6d37409467f64fee56a9c832e5a8c5a",
+      "difficulty": "medium",
+      "path": "cases/functional-00043"
+    },
+    {
+      "case_id": "functional-00044",
+      "case_json_sha256": "a78936b0b7ca6fac2a8dc87941791f5147addfd71f6754c909237066844db599",
+      "difficulty": "medium",
+      "path": "cases/functional-00044"
+    },
+    {
+      "case_id": "functional-00045",
+      "case_json_sha256": "b731a47fb6900d47a80a02b695366a55ca2c05a9b46b23fb0175594c3c572b3f",
+      "difficulty": "easy",
+      "path": "cases/functional-00045"
+    },
+    {
+      "case_id": "functional-00046",
+      "case_json_sha256": "b4d11de54dcf62a22e819b6c76c321573b667a46c8a3b06c9511326903e40afc",
+      "difficulty": "medium",
+      "path": "cases/functional-00046"
+    },
+    {
+      "case_id": "functional-00047",
+      "case_json_sha256": "03041be39134a32a388bc43dc9fc5226e14e8abbd329899a818439c95ad7ad66",
+      "difficulty": "medium",
+      "path": "cases/functional-00047"
+    },
+    {
+      "case_id": "functional-00048",
+      "case_json_sha256": "719773ef57d80e9d44dda676e76960ae947e5d30f177d7bfe589851824f79b5d",
+      "difficulty": "hard",
+      "path": "cases/functional-00048"
+    },
+    {
+      "case_id": "functional-00049",
+      "case_json_sha256": "4f3a9f88d98e454a95bbd544100fd1b4d0ec594e4ce2e2b970f1bd1225e221ab",
+      "difficulty": "hard",
+      "path": "cases/functional-00049"
+    },
+    {
+      "case_id": "functional-00050",
+      "case_json_sha256": "9f0ce76e75313f93bd8b73909739f2b84237da819eb75b387fa915c48da29605",
+      "difficulty": "hard",
+      "path": "cases/functional-00050"
+    },
+    {
+      "case_id": "functional-00051",
+      "case_json_sha256": "4abb022d4f4068a14bf800c6e8d0cbf74dadfc1556eff48d26ea21ce1af245fb",
+      "difficulty": "hard",
+      "path": "cases/functional-00051"
+    },
+    {
+      "case_id": "functional-00052",
+      "case_json_sha256": "98b072c9f604faa1eb70e14836dc1b6cc9eefa988b363b45cb20cc619bb3cbc8",
+      "difficulty": "hard",
+      "path": "cases/functional-00052"
+    },
+    {
+      "case_id": "functional-00053",
+      "case_json_sha256": "0d6a9e796de65cba253bc0642ee744168a5ba6cdef41eb899d13d56f4ae78aa9",
+      "difficulty": "hard",
+      "path": "cases/functional-00053"
+    },
+    {
+      "case_id": "functional-00054",
+      "case_json_sha256": "691e41a03683640d292609b4ee688f06ac0114d8cd9044030bea1dedd1fdc820",
+      "difficulty": "hard",
+      "path": "cases/functional-00054"
+    },
+    {
+      "case_id": "functional-00055",
+      "case_json_sha256": "93f337303b180e225245d9a0ef210609a3fd346c467321bc9d56331e98a9fe18",
+      "difficulty": "hard",
+      "path": "cases/functional-00055"
+    },
+    {
+      "case_id": "functional-00056",
+      "case_json_sha256": "130e2fd7e746a6d500c4bd3d2460e94b2842286e1e2ceba656ca2e2ff8ab12bb",
+      "difficulty": "hard",
+      "path": "cases/functional-00056"
+    },
+    {
+      "case_id": "functional-00057",
+      "case_json_sha256": "ce93f15a3e671eabbc50e53b5ab57d33b4835ea44b01ffab8b622fde3fca2102",
+      "difficulty": "hard",
+      "path": "cases/functional-00057"
+    }
+  ],
+  "dataset_id": "functional-synthesis",
+  "difficulty": {
+    "counts": {
+      "easy": 20,
+      "hard": 18,
+      "medium": 19
+    },
+    "definition": "required components + constraints + parameters + drives + assertions + topology bonus"
+  },
+  "display_name": "Functional Synthesis",
+  "license": {
+    "name": "AGPL-3.0-only"
+  },
+  "schema": "mate-cad-dataset-1.0",
+  "task_ids": [
+    "functional-synthesis"
+  ]
+}

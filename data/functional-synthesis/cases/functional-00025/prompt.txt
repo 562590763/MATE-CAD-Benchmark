@@ -1,0 +1,28 @@
+Generate an upper-branch closed-loop four-bar with parameterized scale and crank ratio. Preserve all link lengths, the commanded crank angle, and both coordinates of loop closure over hidden interventions.
+
+Required components:
+- base: ground link
+- crank: input link
+- coupler: floating link
+- rocker: output link
+
+Required joint or relation types: revolute.
+
+Parameters:
+- scale: default 1.0 ratio; must remain valid from 0.8 to 1.25.
+- crank_ratio: default 1.0 ratio; must remain valid from 0.85 to 1.15.
+
+Driven inputs:
+- input_angle: default 0.0 degree; tested from 0.0 to 100.0.
+
+Behavior requirements:
+-  (tolerance 1e-06).
+-  (tolerance 1e-06).
+-  (tolerance 1e-06).
+-  (tolerance 1e-06).
+- world-space connector distance preserves the parametric link length (tolerance 1e-05).
+- world-space connector distance preserves the parametric link length (tolerance 1e-05).
+- world-space connector distance preserves the parametric link length (tolerance 1e-05).
+-  (tolerance 1e-06).
+
+Collision requirement: unintended penetration must not exceed 0.01 in the contract's normalized units.
